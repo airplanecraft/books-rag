@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Local vector-store data and checkpoints
+*.sqlite
+*.sqlite3
+qdrant_data/
+storage/
+
+# Model weights and caches (downloaded, never committed)
+*.gguf
+*.safetensors
+models/
+.cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
