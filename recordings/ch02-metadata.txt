@@ -1,0 +1,11 @@
+Validated 128 clauses and 4 supporting documents: version is a string, int dates match, authority values known
+
+Three dates, one policyholder (bought 2023, renewed 2024):
+  treatment 2023-11-10, before renewal: 2023
+  treatment 2024-05-10, after renewal: 2024
+  only a treatment date, 2024-05-10: clarify: missing purchase or renewal date
+  no dates at all: clarify: missing purchase or renewal date
+  treatment 2023-01-10, before purchase: clarify: treatment date is before the purchase date
+
+Source conflict: the FAQ applies to 2022-2026, so it enters the 2024 pool: True. It says USD 200,000; 2024 §4.1 says USD 300,000.
+Authority decides: policy wording wins.

@@ -1,0 +1,3161 @@
+meta:
+  insurer: Northstar Mutual (fictional)
+  currency: USD (illustrative, fictional amounts)
+  language: en
+  note: All companies, products, clauses and amounts are fictional. Clause IDs are stable across versions;
+    product+version+clause_id is the unique key.
+  format_choice: 'YAML chosen over JSON: human-diffable in git, comments possible, and the book teaches
+    readers to inspect source data by eye.'
+documents:
+- source_file: family-health-2022.pdf
+  product: family-health
+  version: '2022'
+  doc_type: policy_wording
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  pages_target: 16
+  status: superseded
+  clauses: 22
+- source_file: family-health-2023.pdf
+  product: family-health
+  version: '2023'
+  doc_type: policy_wording
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  pages_target: 16
+  status: superseded
+  clauses: 22
+- source_file: family-health-2024.pdf
+  product: family-health
+  version: '2024'
+  doc_type: policy_wording
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  pages_target: 16
+  status: superseded
+  clauses: 22
+- source_file: family-health-2025.pdf
+  product: family-health
+  version: '2025'
+  doc_type: policy_wording
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  pages_target: 16
+  status: superseded
+  clauses: 22
+- source_file: family-health-2026.pdf
+  product: family-health
+  version: '2026'
+  doc_type: policy_wording
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  pages_target: 16
+  status: current
+  clauses: 22
+- source_file: trip-safe-2024.pdf
+  product: trip-safe
+  version: '2024'
+  doc_type: policy_wording
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  pages_target: 8
+  status: superseded
+  clauses: 6
+- source_file: trip-safe-2025.pdf
+  product: trip-safe
+  version: '2025'
+  doc_type: policy_wording
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  pages_target: 8
+  status: current
+  clauses: 6
+- source_file: home-guard-2025.pdf
+  product: home-guard
+  version: '2025'
+  doc_type: policy_wording
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  pages_target: 8
+  status: current
+  clauses: 6
+- source_file: endorsement-2024-dental-rider.pdf
+  product: family-health
+  version: 2024-2025
+  doc_type: endorsement
+  effective_from: '2024-01-01'
+  effective_to: '2025-12-31'
+  pages_target: 2
+  status: superseded
+  clauses: 0
+- source_file: endorsement-2026-direct-billing.pdf
+  product: family-health
+  version: '2026'
+  doc_type: endorsement
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  pages_target: 2
+  status: current
+  clauses: 0
+- source_file: family-health-brochure-2026.pdf
+  product: family-health
+  version: '2026'
+  doc_type: brochure
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  pages_target: 4
+  status: current
+  clauses: 0
+- source_file: family-health-faq.pdf
+  product: family-health
+  version: web-2026
+  doc_type: faq
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  pages_target: 3
+  status: current
+  clauses: 0
+version_matrix:
+- field: illness_waiting_days
+  clause_id: '3.2'
+  values:
+    '2022': 90
+    '2023': 60
+    '2024': 60
+    '2025': 30
+    '2026': 30
+- field: specified_waiting_days
+  clause_id: '3.3'
+  values:
+    '2022': 180
+    '2023': 180
+    '2024': 180
+    '2025': 120
+    '2026': 120
+- field: annual_limit_usd
+  clause_id: '4.1'
+  values:
+    '2022': 200000
+    '2023': 200000
+    '2024': 300000
+    '2025': 300000
+    '2026': 500000
+- field: room_daily_limit_usd
+  clause_id: '4.2'
+  values:
+    '2022': 200
+    '2023': 200
+    '2024': 300
+    '2025': 300
+    '2026': 400
+- field: deductible_usd
+  clause_id: '4.3'
+  values:
+    '2022': 1000
+    '2023': 1000
+    '2024': 500
+    '2025': 500
+    '2026': 500
+- field: outpatient_copay_percent
+  clause_id: '4.4'
+  values:
+    '2022': 20
+    '2023': 20
+    '2024': 20
+    '2025': 10
+    '2026': 10
+- field: outpatient_sublimit_usd
+  clause_id: '4.4'
+  values:
+    '2022': 5000
+    '2023': 5000
+    '2024': 8000
+    '2025': 8000
+    '2026': 10000
+- field: preexisting_exclusion_months
+  clause_id: '5.2'
+  values:
+    '2022': 24
+    '2023': 24
+    '2024': 12
+    '2025': 12
+    '2026': 12
+- field: dental_status
+  clause_id: '5.4'
+  values:
+    '2022': excluded
+    '2023': excluded
+    '2024': optional_rider
+    '2025': optional_rider
+    '2026': basic_included
+- field: dental_limit_usd
+  clause_id: '5.4'
+  values:
+    '2022': 0
+    '2023': 0
+    '2024': 1000
+    '2025': 1000
+    '2026': 1500
+- field: telemedicine_consults_per_year
+  clause_id: '6.1'
+  values:
+    '2022': 0
+    '2023': 2
+    '2024': 4
+    '2025': 12
+    '2026': unlimited
+- field: claim_documents
+  clause_id: '7.1'
+  values:
+    '2022': paper_originals
+    '2023': paper_originals
+    '2024': electronic_copies
+    '2025': electronic_copies
+    '2026': electronic_copies_and_direct_billing
+- field: claim_deadline_days
+  clause_id: '7.2'
+  values:
+    '2022': 90
+    '2023': 120
+    '2024': 180
+    '2025': 180
+    '2026': 180
+- field: settlement_days
+  clause_id: '7.3'
+  values:
+    '2022': 30
+    '2023': 30
+    '2024': 30
+    '2025': 15
+    '2026': 10
+- field: max_renewal_age
+  clause_id: '8.2'
+  values:
+    '2022': 65
+    '2023': 65
+    '2024': 70
+    '2025': 70
+    '2026': 70
+clauses:
+- product: family-health
+  version: '2022'
+  clause_id: '1.1'
+  section: Definitions
+  heading: Insured person and family members
+  text: The insured person is the person named on the policy schedule. A family policy may also cover
+    the insured person's spouse and children under 18 years of age who live at the same address and are
+    named on the schedule. A person who is not named on the schedule is not covered, even if they are
+    a close relative of the insured person.
+  key_facts:
+    child_max_age: 18
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '1.2'
+  section: Definitions
+  heading: Pre-existing condition and hospital
+  text: A pre-existing condition is an illness, injury or symptom that existed, was diagnosed, or was
+    treated before the policy start date, whether or not a doctor had given it a name. A hospital is a
+    licensed institution that provides inpatient beds, nursing care and operating facilities; a clinic
+    without inpatient beds is not a hospital.
+  key_facts: {}
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '2.1'
+  section: Eligibility
+  heading: Who may buy this policy
+  text: You may buy this policy if you are at least 18 years old and no more than 60 years old on the
+    policy start date and you normally live in the country shown on the policy schedule. The policy runs
+    for 12 months from the start date shown on the schedule. Cover ends at midnight on the renewal date
+    unless the policy is renewed.
+  key_facts:
+    min_entry_age: 18
+    max_entry_age: 60
+    policy_term_months: 12
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '3.1'
+  section: Waiting periods
+  heading: Accident cover starts immediately
+  text: There is no waiting period for treatment of an accidental injury that happens after the policy
+    start date. An accident is a sudden, unexpected event that causes bodily injury and is not caused
+    by illness. Treatment must still be medically necessary, and the exclusions in Section 5 and the limits
+    in Section 4 still apply to every accident claim under this policy.
+  key_facts:
+    accident_waiting_days: 0
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: Illness waiting period
+  text: We do not pay for treatment of an illness that first shows symptoms, is first diagnosed, or is
+    first treated during the first 90 days after the policy start date. This illness waiting period applies
+    again to a new family member from the date that person is added to the policy. It does not apply to
+    accidental injury, which is covered under Clause 3.1.
+  key_facts:
+    illness_waiting_days: 90
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '3.3'
+  section: Waiting periods
+  heading: Specified conditions waiting period
+  text: For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do not pay for treatment
+    during the first 180 days after the policy start date, even if the illness waiting period in Clause
+    3.2 has already ended. After 180 days, treatment of these specified conditions is assessed under Section
+    4 like any other eligible illness.
+  key_facts:
+    specified_waiting_days: 180
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Annual limit
+  text: The most we will pay for all eligible treatment for one insured person in one policy year is USD
+    200,000. This annual limit applies to inpatient, outpatient and telemedicine benefits combined, unless
+    a clause states a separate sub-limit. Amounts above USD 200,000 in a policy year are not carried forward
+    and are not payable by Northstar Mutual.
+  key_facts:
+    annual_limit_usd: 200000
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Inpatient room and board
+  text: When an insured person stays in hospital as an inpatient, we pay the reasonable daily charge for
+    the room, bed and meals up to USD 200 per day. If the hospital charges more than USD 200 per day for
+    room and board, the difference is payable by you. Intensive care charges are assessed under the annual
+    limit in Clause 4.1, not under this daily room limit.
+  key_facts:
+    room_daily_limit_usd: 200
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Annual deductible
+  text: You pay the first USD 1,000 of eligible expenses for each insured person in each policy year.
+    This annual deductible is applied once per insured person per policy year, not once per claim. After
+    the USD 1,000 deductible has been met, eligible expenses are assessed under the limits and co-payments
+    in this section. The deductible does not reduce the annual limit in Clause 4.1.
+  key_facts:
+    deductible_usd: 1000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '4.4'
+  section: Benefits
+  heading: Outpatient treatment and co-payment
+  text: Eligible outpatient consultations, prescribed medicines and diagnostic tests are reimbursed after
+    you pay a co-payment of 20 percent of each eligible bill. The most we will pay for outpatient treatment
+    for one insured person in one policy year is USD 5,000. Outpatient payments also count toward the
+    annual limit in Clause 4.1 and the deductible in Clause 4.3.
+  key_facts:
+    outpatient_copay_percent: 20
+    outpatient_sublimit_usd: 5000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: General exclusions
+  text: We do not pay for cosmetic treatment, treatment that is not medically necessary, experimental
+    treatment, or treatment for infertility. We do not pay for illness or injury caused by war, terrorism,
+    or participation in a riot. Routine examinations are excluded unless a clause in this policy expressly
+    covers them. Each exclusion applies even if a doctor recommends the treatment.
+  key_facts: {}
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '5.2'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay for treatment of a pre-existing condition during the first 24 months after the policy
+    start date. After 24 months of continuous cover, a pre-existing condition that was declared to us
+    and accepted in writing is assessed like any other illness. A condition that was not declared may
+    remain excluded, and Clause 1.2 defines what counts as pre-existing.
+  key_facts:
+    preexisting_exclusion_months: 24
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '5.3'
+  section: Exclusions
+  heading: Hazardous activities
+  text: We do not pay for injury arising from motor racing, mountaineering above 4,000 metres, scuba diving
+    below 30 metres, parachuting, or professional sport. Ordinary recreational sport, school sport and
+    gym exercise are not excluded by this clause. If an activity is organised by an employer or a school,
+    tell us before treatment so that we can confirm whether this exclusion applies.
+  key_facts:
+    mountaineering_limit_metres: 4000
+    scuba_limit_metres: 30
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '5.4'
+  section: Exclusions
+  heading: Dental treatment
+  text: Dental treatment is not covered under this policy. Fillings, crowns, orthodontics, implants and
+    routine dental examinations are excluded, whether the treatment is provided in a hospital or in a
+    dental clinic. Emergency treatment of accidental injury to sound natural teeth is covered under Section
+    4 if it is provided within 7 days of the accident.
+  key_facts:
+    dental_status: excluded
+    dental_limit_usd: 0
+    accidental_teeth_days: 7
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '6.1'
+  section: Additional benefits
+  heading: Telemedicine
+  text: Telemedicine consultations are not covered under this policy. Advice given by telephone, video
+    call or messaging application is not an eligible outpatient expense, even if the doctor later prescribes
+    medicine. A face-to-face outpatient consultation at a recognised clinic may be covered under Clause
+    4.4, subject to the deductible and co-payment that apply there.
+  key_facts:
+    telemedicine_consults_per_year: 0
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '7.1'
+  section: Claims
+  heading: Documents you must send
+  text: To make a claim, send the completed claim form with the original paper invoices, original receipts
+    and the doctor's report to Northstar Mutual. Photocopies, scans and photographs of invoices are not
+    accepted as substitutes for the originals. Keep copies of everything you send, because original documents
+    submitted with a claim will not be returned to you.
+  key_facts:
+    claim_documents: paper_originals
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '7.2'
+  section: Claims
+  heading: Claim notification deadline
+  text: You must tell us about a claim and send the documents in Clause 7.1 within 90 days after the treatment
+    ends. If you miss the 90 day deadline because you were in hospital or otherwise unable to act, tell
+    us as soon as you reasonably can and explain the delay. Late claims without a reasonable explanation
+    may be refused.
+  key_facts:
+    claim_deadline_days: 90
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '7.3'
+  section: Claims
+  heading: How and when we pay
+  text: Once we have received all documents we reasonably need, we will pay an approved claim within 30
+    working days. Payment is made to the policyholder's bank account shown on the claim form. If part
+    of a claim is approved and part is not, we will explain the difference in writing and identify the
+    clause we relied on for any amount we do not pay.
+  key_facts:
+    settlement_days: 30
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '8.1'
+  section: Renewal
+  heading: Renewal guarantee
+  text: We will offer to renew this policy each year if premiums are paid on time, even if you have made
+    claims. We may change the premium and the policy terms at renewal, and the version that applies after
+    renewal is the version in force on the renewal date. A claim for treatment before the renewal date
+    is assessed under the version that applied when the treatment happened.
+  key_facts: {}
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '8.2'
+  section: Renewal
+  heading: Maximum renewal age
+  text: This policy may be renewed up to the renewal date immediately before the insured person's 65th
+    birthday. Cover for that insured person ends on that renewal date and cannot be renewed beyond age
+    65. Other family members named on the schedule may continue if they remain within the age limit in
+    this clause and premiums continue to be paid.
+  key_facts:
+    max_renewal_age: 65
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '9.1'
+  section: General
+  heading: Premium grace period
+  text: If a renewal premium is not paid by the renewal date, you have a grace period of 30 days to pay
+    it. If the premium is paid within the 30 day grace period, cover continues without a break. If it
+    is not paid by the end of the grace period, the policy ends on the renewal date and treatment after
+    that date is not covered.
+  key_facts:
+    grace_period_days: 30
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2022'
+  clause_id: '9.2'
+  section: General
+  heading: Endorsements and order of precedence
+  text: An endorsement is a written change to this policy issued by Northstar Mutual. If an endorsement
+    conflicts with the main policy wording, the endorsement prevails for the people, period and subject
+    matter it states. A brochure, summary or frequently asked questions page does not change this policy;
+    if such a document conflicts with the policy wording, the policy wording prevails.
+  key_facts: {}
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2022.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2022-01-01'
+  effective_to: '2022-12-31'
+  effective_from_int: 20220101
+  effective_to_int: 20221231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '1.1'
+  section: Definitions
+  heading: Insured person and family members
+  text: The insured person is the person named on the policy schedule. A family policy may also cover
+    the insured person's spouse and children under 18 years of age who live at the same address and are
+    named on the schedule. A person who is not named on the schedule is not covered, even if they are
+    a close relative of the insured person.
+  key_facts:
+    child_max_age: 18
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '1.2'
+  section: Definitions
+  heading: Pre-existing condition and hospital
+  text: A pre-existing condition is an illness, injury or symptom that existed, was diagnosed, or was
+    treated before the policy start date, whether or not a doctor had given it a name. A hospital is a
+    licensed institution that provides inpatient beds, nursing care and operating facilities; a clinic
+    without inpatient beds is not a hospital.
+  key_facts: {}
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '2.1'
+  section: Eligibility
+  heading: Who may buy this policy
+  text: You may buy this policy if you are at least 18 years old and no more than 60 years old on the
+    policy start date and you normally live in the country shown on the policy schedule. The policy runs
+    for 12 months from the start date shown on the schedule. Cover ends at midnight on the renewal date
+    unless the policy is renewed.
+  key_facts:
+    min_entry_age: 18
+    max_entry_age: 60
+    policy_term_months: 12
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '3.1'
+  section: Waiting periods
+  heading: Accident cover starts immediately
+  text: There is no waiting period for treatment of an accidental injury that happens after the policy
+    start date. An accident is a sudden, unexpected event that causes bodily injury and is not caused
+    by illness. Treatment must still be medically necessary, and the exclusions in Section 5 and the limits
+    in Section 4 still apply to every accident claim under this policy.
+  key_facts:
+    accident_waiting_days: 0
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: Illness waiting period
+  text: We do not pay for treatment of an illness that first shows symptoms, is first diagnosed, or is
+    first treated during the first 60 days after the policy start date. This illness waiting period applies
+    again to a new family member from the date that person is added to the policy. It does not apply to
+    accidental injury, which is covered under Clause 3.1.
+  key_facts:
+    illness_waiting_days: 60
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '3.3'
+  section: Waiting periods
+  heading: Specified conditions waiting period
+  text: For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do not pay for treatment
+    during the first 180 days after the policy start date, even if the illness waiting period in Clause
+    3.2 has already ended. After 180 days, treatment of these specified conditions is assessed under Section
+    4 like any other eligible illness.
+  key_facts:
+    specified_waiting_days: 180
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Annual limit
+  text: The most we will pay for all eligible treatment for one insured person in one policy year is USD
+    200,000. This annual limit applies to inpatient, outpatient and telemedicine benefits combined, unless
+    a clause states a separate sub-limit. Amounts above USD 200,000 in a policy year are not carried forward
+    and are not payable by Northstar Mutual.
+  key_facts:
+    annual_limit_usd: 200000
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Inpatient room and board
+  text: When an insured person stays in hospital as an inpatient, we pay the reasonable daily charge for
+    the room, bed and meals up to USD 200 per day. If the hospital charges more than USD 200 per day for
+    room and board, the difference is payable by you. Intensive care charges are assessed under the annual
+    limit in Clause 4.1, not under this daily room limit.
+  key_facts:
+    room_daily_limit_usd: 200
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Annual deductible
+  text: You pay the first USD 1,000 of eligible expenses for each insured person in each policy year.
+    This annual deductible is applied once per insured person per policy year, not once per claim. After
+    the USD 1,000 deductible has been met, eligible expenses are assessed under the limits and co-payments
+    in this section. The deductible does not reduce the annual limit in Clause 4.1.
+  key_facts:
+    deductible_usd: 1000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '4.4'
+  section: Benefits
+  heading: Outpatient treatment and co-payment
+  text: Eligible outpatient consultations, prescribed medicines and diagnostic tests are reimbursed after
+    you pay a co-payment of 20 percent of each eligible bill. The most we will pay for outpatient treatment
+    for one insured person in one policy year is USD 5,000. Outpatient payments also count toward the
+    annual limit in Clause 4.1 and the deductible in Clause 4.3.
+  key_facts:
+    outpatient_copay_percent: 20
+    outpatient_sublimit_usd: 5000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: General exclusions
+  text: We do not pay for cosmetic treatment, treatment that is not medically necessary, experimental
+    treatment, or treatment for infertility. We do not pay for illness or injury caused by war, terrorism,
+    or participation in a riot. Routine examinations are excluded unless a clause in this policy expressly
+    covers them. Each exclusion applies even if a doctor recommends the treatment.
+  key_facts: {}
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '5.2'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay for treatment of a pre-existing condition during the first 24 months after the policy
+    start date. After 24 months of continuous cover, a pre-existing condition that was declared to us
+    and accepted in writing is assessed like any other illness. A condition that was not declared may
+    remain excluded, and Clause 1.2 defines what counts as pre-existing.
+  key_facts:
+    preexisting_exclusion_months: 24
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '5.3'
+  section: Exclusions
+  heading: Hazardous activities
+  text: We do not pay for injury arising from motor racing, mountaineering above 4,000 metres, scuba diving
+    below 30 metres, parachuting, or professional sport. Ordinary recreational sport, school sport and
+    gym exercise are not excluded by this clause. If an activity is organised by an employer or a school,
+    tell us before treatment so that we can confirm whether this exclusion applies.
+  key_facts:
+    mountaineering_limit_metres: 4000
+    scuba_limit_metres: 30
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '5.4'
+  section: Exclusions
+  heading: Dental treatment
+  text: Dental treatment is not covered under this policy. Fillings, crowns, orthodontics, implants and
+    routine dental examinations are excluded, whether the treatment is provided in a hospital or in a
+    dental clinic. Emergency treatment of accidental injury to sound natural teeth is covered under Section
+    4 if it is provided within 7 days of the accident.
+  key_facts:
+    dental_status: excluded
+    dental_limit_usd: 0
+    accidental_teeth_days: 7
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '6.1'
+  section: Additional benefits
+  heading: Telemedicine
+  text: Telemedicine consultations with a doctor on the Northstar Mutual panel are covered for up to 2
+    consultations in each policy year. Each consultation must be booked through the panel service so that
+    the doctor's notes and any prescription are recorded. Consultations beyond 2 in a policy year, and
+    consultations outside the panel, are not eligible expenses under this policy.
+  key_facts:
+    telemedicine_consults_per_year: 2
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '7.1'
+  section: Claims
+  heading: Documents you must send
+  text: To make a claim, send the completed claim form with the original paper invoices, original receipts
+    and the doctor's report to Northstar Mutual. Photocopies, scans and photographs of invoices are not
+    accepted as substitutes for the originals. Keep copies of everything you send, because original documents
+    submitted with a claim will not be returned to you.
+  key_facts:
+    claim_documents: paper_originals
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '7.2'
+  section: Claims
+  heading: Claim notification deadline
+  text: You must tell us about a claim and send the documents in Clause 7.1 within 120 days after the
+    treatment ends. If you miss the 120 day deadline because you were in hospital or otherwise unable
+    to act, tell us as soon as you reasonably can and explain the delay. Late claims without a reasonable
+    explanation may be refused.
+  key_facts:
+    claim_deadline_days: 120
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '7.3'
+  section: Claims
+  heading: How and when we pay
+  text: Once we have received all documents we reasonably need, we will pay an approved claim within 30
+    working days. Payment is made to the policyholder's bank account shown on the claim form. If part
+    of a claim is approved and part is not, we will explain the difference in writing and identify the
+    clause we relied on for any amount we do not pay.
+  key_facts:
+    settlement_days: 30
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '8.1'
+  section: Renewal
+  heading: Renewal guarantee
+  text: We will offer to renew this policy each year if premiums are paid on time, even if you have made
+    claims. We may change the premium and the policy terms at renewal, and the version that applies after
+    renewal is the version in force on the renewal date. A claim for treatment before the renewal date
+    is assessed under the version that applied when the treatment happened.
+  key_facts: {}
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '8.2'
+  section: Renewal
+  heading: Maximum renewal age
+  text: This policy may be renewed up to the renewal date immediately before the insured person's 65th
+    birthday. Cover for that insured person ends on that renewal date and cannot be renewed beyond age
+    65. Other family members named on the schedule may continue if they remain within the age limit in
+    this clause and premiums continue to be paid.
+  key_facts:
+    max_renewal_age: 65
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '9.1'
+  section: General
+  heading: Premium grace period
+  text: If a renewal premium is not paid by the renewal date, you have a grace period of 30 days to pay
+    it. If the premium is paid within the 30 day grace period, cover continues without a break. If it
+    is not paid by the end of the grace period, the policy ends on the renewal date and treatment after
+    that date is not covered.
+  key_facts:
+    grace_period_days: 30
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2023'
+  clause_id: '9.2'
+  section: General
+  heading: Endorsements and order of precedence
+  text: An endorsement is a written change to this policy issued by Northstar Mutual. If an endorsement
+    conflicts with the main policy wording, the endorsement prevails for the people, period and subject
+    matter it states. A brochure, summary or frequently asked questions page does not change this policy;
+    if such a document conflicts with the policy wording, the policy wording prevails.
+  key_facts: {}
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2023.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2023-01-01'
+  effective_to: '2023-12-31'
+  effective_from_int: 20230101
+  effective_to_int: 20231231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '1.1'
+  section: Definitions
+  heading: Insured person and family members
+  text: The insured person is the person named on the policy schedule. A family policy may also cover
+    the insured person's spouse and children under 18 years of age who live at the same address and are
+    named on the schedule. A person who is not named on the schedule is not covered, even if they are
+    a close relative of the insured person.
+  key_facts:
+    child_max_age: 18
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '1.2'
+  section: Definitions
+  heading: Pre-existing condition and hospital
+  text: A pre-existing condition is an illness, injury or symptom that existed, was diagnosed, or was
+    treated before the policy start date, whether or not a doctor had given it a name. A hospital is a
+    licensed institution that provides inpatient beds, nursing care and operating facilities; a clinic
+    without inpatient beds is not a hospital.
+  key_facts: {}
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '2.1'
+  section: Eligibility
+  heading: Who may buy this policy
+  text: You may buy this policy if you are at least 18 years old and no more than 60 years old on the
+    policy start date and you normally live in the country shown on the policy schedule. The policy runs
+    for 12 months from the start date shown on the schedule. Cover ends at midnight on the renewal date
+    unless the policy is renewed.
+  key_facts:
+    min_entry_age: 18
+    max_entry_age: 60
+    policy_term_months: 12
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '3.1'
+  section: Waiting periods
+  heading: Accident cover starts immediately
+  text: There is no waiting period for treatment of an accidental injury that happens after the policy
+    start date. An accident is a sudden, unexpected event that causes bodily injury and is not caused
+    by illness. Treatment must still be medically necessary, and the exclusions in Section 5 and the limits
+    in Section 4 still apply to every accident claim under this policy.
+  key_facts:
+    accident_waiting_days: 0
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: Illness waiting period
+  text: We do not pay for treatment of an illness that first shows symptoms, is first diagnosed, or is
+    first treated during the first 60 days after the policy start date. This illness waiting period applies
+    again to a new family member from the date that person is added to the policy. It does not apply to
+    accidental injury, which is covered under Clause 3.1.
+  key_facts:
+    illness_waiting_days: 60
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '3.3'
+  section: Waiting periods
+  heading: Specified conditions waiting period
+  text: For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do not pay for treatment
+    during the first 180 days after the policy start date, even if the illness waiting period in Clause
+    3.2 has already ended. After 180 days, treatment of these specified conditions is assessed under Section
+    4 like any other eligible illness.
+  key_facts:
+    specified_waiting_days: 180
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Annual limit
+  text: The most we will pay for all eligible treatment for one insured person in one policy year is USD
+    300,000. This annual limit applies to inpatient, outpatient and telemedicine benefits combined, unless
+    a clause states a separate sub-limit. Amounts above USD 300,000 in a policy year are not carried forward
+    and are not payable by Northstar Mutual.
+  key_facts:
+    annual_limit_usd: 300000
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Inpatient room and board
+  text: When an insured person stays in hospital as an inpatient, we pay the reasonable daily charge for
+    the room, bed and meals up to USD 300 per day. If the hospital charges more than USD 300 per day for
+    room and board, the difference is payable by you. Intensive care charges are assessed under the annual
+    limit in Clause 4.1, not under this daily room limit.
+  key_facts:
+    room_daily_limit_usd: 300
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Annual deductible
+  text: You pay the first USD 500 of eligible expenses for each insured person in each policy year. This
+    annual deductible is applied once per insured person per policy year, not once per claim. After the
+    USD 500 deductible has been met, eligible expenses are assessed under the limits and co-payments in
+    this section. The deductible does not reduce the annual limit in Clause 4.1.
+  key_facts:
+    deductible_usd: 500
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '4.4'
+  section: Benefits
+  heading: Outpatient treatment and co-payment
+  text: Eligible outpatient consultations, prescribed medicines and diagnostic tests are reimbursed after
+    you pay a co-payment of 20 percent of each eligible bill. The most we will pay for outpatient treatment
+    for one insured person in one policy year is USD 8,000. Outpatient payments also count toward the
+    annual limit in Clause 4.1 and the deductible in Clause 4.3.
+  key_facts:
+    outpatient_copay_percent: 20
+    outpatient_sublimit_usd: 8000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: General exclusions
+  text: We do not pay for cosmetic treatment, treatment that is not medically necessary, experimental
+    treatment, or treatment for infertility. We do not pay for illness or injury caused by war, terrorism,
+    or participation in a riot. Routine examinations are excluded unless a clause in this policy expressly
+    covers them. Each exclusion applies even if a doctor recommends the treatment.
+  key_facts: {}
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '5.2'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay for treatment of a pre-existing condition during the first 12 months after the policy
+    start date. After 12 months of continuous cover, a pre-existing condition that was declared to us
+    and accepted in writing is assessed like any other illness. A condition that was not declared may
+    remain excluded, and Clause 1.2 defines what counts as pre-existing.
+  key_facts:
+    preexisting_exclusion_months: 12
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '5.3'
+  section: Exclusions
+  heading: Hazardous activities
+  text: We do not pay for injury arising from motor racing, mountaineering above 4,000 metres, scuba diving
+    below 30 metres, parachuting, or professional sport. Ordinary recreational sport, school sport and
+    gym exercise are not excluded by this clause. If an activity is organised by an employer or a school,
+    tell us before treatment so that we can confirm whether this exclusion applies.
+  key_facts:
+    mountaineering_limit_metres: 4000
+    scuba_limit_metres: 30
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '5.4'
+  section: Exclusions
+  heading: Dental treatment
+  text: Routine dental treatment is covered only if the optional Dental Rider is shown on the policy schedule
+    and the extra premium has been paid. Where the rider applies, eligible dental treatment is reimbursed
+    at 50 percent of reasonable charges, up to USD 1,000 in each policy year, after a dental waiting period
+    of 90 days. Orthodontics and implants remain excluded.
+  key_facts:
+    dental_status: optional_rider
+    dental_limit_usd: 1000
+    dental_copay_percent: 50
+    dental_waiting_days: 90
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '6.1'
+  section: Additional benefits
+  heading: Telemedicine
+  text: Telemedicine consultations with a doctor on the Northstar Mutual panel are covered for up to 4
+    consultations in each policy year. Each consultation must be booked through the panel service so that
+    the doctor's notes and any prescription are recorded. Consultations beyond 4 in a policy year, and
+    consultations outside the panel, are not eligible expenses under this policy.
+  key_facts:
+    telemedicine_consults_per_year: 4
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '7.1'
+  section: Claims
+  heading: Documents you must send
+  text: To make a claim, send the completed claim form with clear electronic copies of the invoices, receipts
+    and the doctor's report through the Northstar Mutual claims portal or by email. Paper originals are
+    not required, but you must keep them for 12 months and provide them if we ask. Illegible copies may
+    delay assessment of the claim.
+  key_facts:
+    claim_documents: electronic_copies
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '7.2'
+  section: Claims
+  heading: Claim notification deadline
+  text: You must tell us about a claim and send the documents in Clause 7.1 within 180 days after the
+    treatment ends. If you miss the 180 day deadline because you were in hospital or otherwise unable
+    to act, tell us as soon as you reasonably can and explain the delay. Late claims without a reasonable
+    explanation may be refused.
+  key_facts:
+    claim_deadline_days: 180
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '7.3'
+  section: Claims
+  heading: How and when we pay
+  text: Once we have received all documents we reasonably need, we will pay an approved claim within 30
+    working days. Payment is made to the policyholder's bank account shown on the claim form. If part
+    of a claim is approved and part is not, we will explain the difference in writing and identify the
+    clause we relied on for any amount we do not pay.
+  key_facts:
+    settlement_days: 30
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '8.1'
+  section: Renewal
+  heading: Renewal guarantee
+  text: We will offer to renew this policy each year if premiums are paid on time, even if you have made
+    claims. We may change the premium and the policy terms at renewal, and the version that applies after
+    renewal is the version in force on the renewal date. A claim for treatment before the renewal date
+    is assessed under the version that applied when the treatment happened.
+  key_facts: {}
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '8.2'
+  section: Renewal
+  heading: Maximum renewal age
+  text: This policy may be renewed up to the renewal date immediately before the insured person's 70th
+    birthday. Cover for that insured person ends on that renewal date and cannot be renewed beyond age
+    70. Other family members named on the schedule may continue if they remain within the age limit in
+    this clause and premiums continue to be paid.
+  key_facts:
+    max_renewal_age: 70
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '9.1'
+  section: General
+  heading: Premium grace period
+  text: If a renewal premium is not paid by the renewal date, you have a grace period of 30 days to pay
+    it. If the premium is paid within the 30 day grace period, cover continues without a break. If it
+    is not paid by the end of the grace period, the policy ends on the renewal date and treatment after
+    that date is not covered.
+  key_facts:
+    grace_period_days: 30
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2024'
+  clause_id: '9.2'
+  section: General
+  heading: Endorsements and order of precedence
+  text: An endorsement is a written change to this policy issued by Northstar Mutual. If an endorsement
+    conflicts with the main policy wording, the endorsement prevails for the people, period and subject
+    matter it states. A brochure, summary or frequently asked questions page does not change this policy;
+    if such a document conflicts with the policy wording, the policy wording prevails.
+  key_facts: {}
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '1.1'
+  section: Definitions
+  heading: Insured person and family members
+  text: The insured person is the person named on the policy schedule. A family policy may also cover
+    the insured person's spouse and children under 18 years of age who live at the same address and are
+    named on the schedule. A person who is not named on the schedule is not covered, even if they are
+    a close relative of the insured person.
+  key_facts:
+    child_max_age: 18
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '1.2'
+  section: Definitions
+  heading: Pre-existing condition and hospital
+  text: A pre-existing condition is an illness, injury or symptom that existed, was diagnosed, or was
+    treated before the policy start date, whether or not a doctor had given it a name. A hospital is a
+    licensed institution that provides inpatient beds, nursing care and operating facilities; a clinic
+    without inpatient beds is not a hospital.
+  key_facts: {}
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '2.1'
+  section: Eligibility
+  heading: Who may buy this policy
+  text: You may buy this policy if you are at least 18 years old and no more than 60 years old on the
+    policy start date and you normally live in the country shown on the policy schedule. The policy runs
+    for 12 months from the start date shown on the schedule. Cover ends at midnight on the renewal date
+    unless the policy is renewed.
+  key_facts:
+    min_entry_age: 18
+    max_entry_age: 60
+    policy_term_months: 12
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '3.1'
+  section: Waiting periods
+  heading: Accident cover starts immediately
+  text: There is no waiting period for treatment of an accidental injury that happens after the policy
+    start date. An accident is a sudden, unexpected event that causes bodily injury and is not caused
+    by illness. Treatment must still be medically necessary, and the exclusions in Section 5 and the limits
+    in Section 4 still apply to every accident claim under this policy.
+  key_facts:
+    accident_waiting_days: 0
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: Illness waiting period
+  text: We do not pay for treatment of an illness that first shows symptoms, is first diagnosed, or is
+    first treated during the first 30 days after the policy start date. This illness waiting period applies
+    again to a new family member from the date that person is added to the policy. It does not apply to
+    accidental injury, which is covered under Clause 3.1.
+  key_facts:
+    illness_waiting_days: 30
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '3.3'
+  section: Waiting periods
+  heading: Specified conditions waiting period
+  text: For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do not pay for treatment
+    during the first 120 days after the policy start date, even if the illness waiting period in Clause
+    3.2 has already ended. After 120 days, treatment of these specified conditions is assessed under Section
+    4 like any other eligible illness.
+  key_facts:
+    specified_waiting_days: 120
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Annual limit
+  text: The most we will pay for all eligible treatment for one insured person in one policy year is USD
+    300,000. This annual limit applies to inpatient, outpatient and telemedicine benefits combined, unless
+    a clause states a separate sub-limit. Amounts above USD 300,000 in a policy year are not carried forward
+    and are not payable by Northstar Mutual.
+  key_facts:
+    annual_limit_usd: 300000
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Inpatient room and board
+  text: When an insured person stays in hospital as an inpatient, we pay the reasonable daily charge for
+    the room, bed and meals up to USD 300 per day. If the hospital charges more than USD 300 per day for
+    room and board, the difference is payable by you. Intensive care charges are assessed under the annual
+    limit in Clause 4.1, not under this daily room limit.
+  key_facts:
+    room_daily_limit_usd: 300
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Annual deductible
+  text: You pay the first USD 500 of eligible expenses for each insured person in each policy year. This
+    annual deductible is applied once per insured person per policy year, not once per claim. After the
+    USD 500 deductible has been met, eligible expenses are assessed under the limits and co-payments in
+    this section. The deductible does not reduce the annual limit in Clause 4.1.
+  key_facts:
+    deductible_usd: 500
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '4.4'
+  section: Benefits
+  heading: Outpatient treatment and co-payment
+  text: Eligible outpatient consultations, prescribed medicines and diagnostic tests are reimbursed after
+    you pay a co-payment of 10 percent of each eligible bill. The most we will pay for outpatient treatment
+    for one insured person in one policy year is USD 8,000. Outpatient payments also count toward the
+    annual limit in Clause 4.1 and the deductible in Clause 4.3.
+  key_facts:
+    outpatient_copay_percent: 10
+    outpatient_sublimit_usd: 8000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: General exclusions
+  text: We do not pay for cosmetic treatment, treatment that is not medically necessary, experimental
+    treatment, or treatment for infertility. We do not pay for illness or injury caused by war, terrorism,
+    or participation in a riot. Routine examinations are excluded unless a clause in this policy expressly
+    covers them. Each exclusion applies even if a doctor recommends the treatment.
+  key_facts: {}
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '5.2'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay for treatment of a pre-existing condition during the first 12 months after the policy
+    start date. After 12 months of continuous cover, a pre-existing condition that was declared to us
+    and accepted in writing is assessed like any other illness. A condition that was not declared may
+    remain excluded, and Clause 1.2 defines what counts as pre-existing.
+  key_facts:
+    preexisting_exclusion_months: 12
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '5.3'
+  section: Exclusions
+  heading: Hazardous activities
+  text: We do not pay for injury arising from motor racing, mountaineering above 4,000 metres, scuba diving
+    below 30 metres, parachuting, or professional sport. Ordinary recreational sport, school sport and
+    gym exercise are not excluded by this clause. If an activity is organised by an employer or a school,
+    tell us before treatment so that we can confirm whether this exclusion applies.
+  key_facts:
+    mountaineering_limit_metres: 4000
+    scuba_limit_metres: 30
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '5.4'
+  section: Exclusions
+  heading: Dental treatment
+  text: Routine dental treatment is covered only if the optional Dental Rider is shown on the policy schedule
+    and the extra premium has been paid. Where the rider applies, eligible dental treatment is reimbursed
+    at 50 percent of reasonable charges, up to USD 1,000 in each policy year, after a dental waiting period
+    of 90 days. Orthodontics and implants remain excluded.
+  key_facts:
+    dental_status: optional_rider
+    dental_limit_usd: 1000
+    dental_copay_percent: 50
+    dental_waiting_days: 90
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '6.1'
+  section: Additional benefits
+  heading: Telemedicine
+  text: Telemedicine consultations with a doctor on the Northstar Mutual panel are covered for up to 12
+    consultations in each policy year. Each consultation must be booked through the panel service so that
+    the doctor's notes and any prescription are recorded. Consultations beyond 12 in a policy year, and
+    consultations outside the panel, are not eligible expenses under this policy.
+  key_facts:
+    telemedicine_consults_per_year: 12
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '7.1'
+  section: Claims
+  heading: Documents you must send
+  text: To make a claim, send the completed claim form with clear electronic copies of the invoices, receipts
+    and the doctor's report through the Northstar Mutual claims portal or by email. Paper originals are
+    not required, but you must keep them for 12 months and provide them if we ask. Illegible copies may
+    delay assessment of the claim.
+  key_facts:
+    claim_documents: electronic_copies
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '7.2'
+  section: Claims
+  heading: Claim notification deadline
+  text: You must tell us about a claim and send the documents in Clause 7.1 within 180 days after the
+    treatment ends. If you miss the 180 day deadline because you were in hospital or otherwise unable
+    to act, tell us as soon as you reasonably can and explain the delay. Late claims without a reasonable
+    explanation may be refused.
+  key_facts:
+    claim_deadline_days: 180
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '7.3'
+  section: Claims
+  heading: How and when we pay
+  text: Once we have received all documents we reasonably need, we will pay an approved claim within 15
+    working days. Payment is made to the policyholder's bank account shown on the claim form. If part
+    of a claim is approved and part is not, we will explain the difference in writing and identify the
+    clause we relied on for any amount we do not pay.
+  key_facts:
+    settlement_days: 15
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '8.1'
+  section: Renewal
+  heading: Renewal guarantee
+  text: We will offer to renew this policy each year if premiums are paid on time, even if you have made
+    claims. We may change the premium and the policy terms at renewal, and the version that applies after
+    renewal is the version in force on the renewal date. A claim for treatment before the renewal date
+    is assessed under the version that applied when the treatment happened.
+  key_facts: {}
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '8.2'
+  section: Renewal
+  heading: Maximum renewal age
+  text: This policy may be renewed up to the renewal date immediately before the insured person's 70th
+    birthday. Cover for that insured person ends on that renewal date and cannot be renewed beyond age
+    70. Other family members named on the schedule may continue if they remain within the age limit in
+    this clause and premiums continue to be paid.
+  key_facts:
+    max_renewal_age: 70
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '9.1'
+  section: General
+  heading: Premium grace period
+  text: If a renewal premium is not paid by the renewal date, you have a grace period of 30 days to pay
+    it. If the premium is paid within the 30 day grace period, cover continues without a break. If it
+    is not paid by the end of the grace period, the policy ends on the renewal date and treatment after
+    that date is not covered.
+  key_facts:
+    grace_period_days: 30
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2025'
+  clause_id: '9.2'
+  section: General
+  heading: Endorsements and order of precedence
+  text: An endorsement is a written change to this policy issued by Northstar Mutual. If an endorsement
+    conflicts with the main policy wording, the endorsement prevails for the people, period and subject
+    matter it states. A brochure, summary or frequently asked questions page does not change this policy;
+    if such a document conflicts with the policy wording, the policy wording prevails.
+  key_facts: {}
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2025.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '1.1'
+  section: Definitions
+  heading: Insured person and family members
+  text: The insured person is the person named on the policy schedule. A family policy may also cover
+    the insured person's spouse and children under 18 years of age who live at the same address and are
+    named on the schedule. A person who is not named on the schedule is not covered, even if they are
+    a close relative of the insured person.
+  key_facts:
+    child_max_age: 18
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '1.2'
+  section: Definitions
+  heading: Pre-existing condition and hospital
+  text: A pre-existing condition is an illness, injury or symptom that existed, was diagnosed, or was
+    treated before the policy start date, whether or not a doctor had given it a name. A hospital is a
+    licensed institution that provides inpatient beds, nursing care and operating facilities; a clinic
+    without inpatient beds is not a hospital.
+  key_facts: {}
+  page_start: 3
+  page_end: 3
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '2.1'
+  section: Eligibility
+  heading: Who may buy this policy
+  text: You may buy this policy if you are at least 18 years old and no more than 60 years old on the
+    policy start date and you normally live in the country shown on the policy schedule. The policy runs
+    for 12 months from the start date shown on the schedule. Cover ends at midnight on the renewal date
+    unless the policy is renewed.
+  key_facts:
+    min_entry_age: 18
+    max_entry_age: 60
+    policy_term_months: 12
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '3.1'
+  section: Waiting periods
+  heading: Accident cover starts immediately
+  text: There is no waiting period for treatment of an accidental injury that happens after the policy
+    start date. An accident is a sudden, unexpected event that causes bodily injury and is not caused
+    by illness. Treatment must still be medically necessary, and the exclusions in Section 5 and the limits
+    in Section 4 still apply to every accident claim under this policy.
+  key_facts:
+    accident_waiting_days: 0
+  page_start: 4
+  page_end: 4
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: Illness waiting period
+  text: We do not pay for treatment of an illness that first shows symptoms, is first diagnosed, or is
+    first treated during the first 30 days after the policy start date. This illness waiting period applies
+    again to a new family member from the date that person is added to the policy. It does not apply to
+    accidental injury, which is covered under Clause 3.1.
+  key_facts:
+    illness_waiting_days: 30
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '3.3'
+  section: Waiting periods
+  heading: Specified conditions waiting period
+  text: For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do not pay for treatment
+    during the first 120 days after the policy start date, even if the illness waiting period in Clause
+    3.2 has already ended. After 120 days, treatment of these specified conditions is assessed under Section
+    4 like any other eligible illness.
+  key_facts:
+    specified_waiting_days: 120
+  page_start: 5
+  page_end: 5
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Annual limit
+  text: The most we will pay for all eligible treatment for one insured person in one policy year is USD
+    500,000. This annual limit applies to inpatient, outpatient and telemedicine benefits combined, unless
+    a clause states a separate sub-limit. Amounts above USD 500,000 in a policy year are not carried forward
+    and are not payable by Northstar Mutual.
+  key_facts:
+    annual_limit_usd: 500000
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Inpatient room and board
+  text: When an insured person stays in hospital as an inpatient, we pay the reasonable daily charge for
+    the room, bed and meals up to USD 400 per day. If the hospital charges more than USD 400 per day for
+    room and board, the difference is payable by you. Intensive care charges are assessed under the annual
+    limit in Clause 4.1, not under this daily room limit.
+  key_facts:
+    room_daily_limit_usd: 400
+  page_start: 6
+  page_end: 6
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Annual deductible
+  text: You pay the first USD 500 of eligible expenses for each insured person in each policy year. This
+    annual deductible is applied once per insured person per policy year, not once per claim. After the
+    USD 500 deductible has been met, eligible expenses are assessed under the limits and co-payments in
+    this section. The deductible does not reduce the annual limit in Clause 4.1.
+  key_facts:
+    deductible_usd: 500
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '4.4'
+  section: Benefits
+  heading: Outpatient treatment and co-payment
+  text: Eligible outpatient consultations, prescribed medicines and diagnostic tests are reimbursed after
+    you pay a co-payment of 10 percent of each eligible bill. The most we will pay for outpatient treatment
+    for one insured person in one policy year is USD 10,000. Outpatient payments also count toward the
+    annual limit in Clause 4.1 and the deductible in Clause 4.3.
+  key_facts:
+    outpatient_copay_percent: 10
+    outpatient_sublimit_usd: 10000
+  page_start: 7
+  page_end: 7
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: General exclusions
+  text: We do not pay for cosmetic treatment, treatment that is not medically necessary, experimental
+    treatment, or treatment for infertility. We do not pay for illness or injury caused by war, terrorism,
+    or participation in a riot. Routine examinations are excluded unless a clause in this policy expressly
+    covers them. Each exclusion applies even if a doctor recommends the treatment.
+  key_facts: {}
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '5.2'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay for treatment of a pre-existing condition during the first 12 months after the policy
+    start date. After 12 months of continuous cover, a pre-existing condition that was declared to us
+    and accepted in writing is assessed like any other illness. A condition that was not declared may
+    remain excluded, and Clause 1.2 defines what counts as pre-existing.
+  key_facts:
+    preexisting_exclusion_months: 12
+  page_start: 8
+  page_end: 8
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '5.3'
+  section: Exclusions
+  heading: Hazardous activities
+  text: We do not pay for injury arising from motor racing, mountaineering above 4,000 metres, scuba diving
+    below 30 metres, parachuting, or professional sport. Ordinary recreational sport, school sport and
+    gym exercise are not excluded by this clause. If an activity is organised by an employer or a school,
+    tell us before treatment so that we can confirm whether this exclusion applies.
+  key_facts:
+    mountaineering_limit_metres: 4000
+    scuba_limit_metres: 30
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '5.4'
+  section: Exclusions
+  heading: Dental treatment
+  text: Basic dental treatment is included in this policy. Examinations, cleaning, fillings and simple
+    extractions are reimbursed at 70 percent of reasonable charges, up to USD 1,500 in each policy year,
+    after a dental waiting period of 90 days. Orthodontics, implants and cosmetic dental treatment remain
+    excluded, and no separate Dental Rider premium is charged.
+  key_facts:
+    dental_status: basic_included
+    dental_limit_usd: 1500
+    dental_reimbursement_percent: 70
+    dental_waiting_days: 90
+  page_start: 9
+  page_end: 9
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '6.1'
+  section: Additional benefits
+  heading: Telemedicine
+  text: Telemedicine consultations with a doctor on the Northstar Mutual panel are covered without a fixed
+    annual consultation limit. Each consultation must be booked through the panel service so that the
+    doctor's notes and any prescription are recorded. Medicines prescribed during a telemedicine consultation
+    are assessed under Clause 4.4 and remain subject to its co-payment and annual sub-limit.
+  key_facts:
+    telemedicine_consults_per_year: unlimited
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '7.1'
+  section: Claims
+  heading: Documents you must send
+  text: To make a claim, send the completed claim form with clear electronic copies of the invoices, receipts
+    and the doctor's report through the Northstar Mutual claims portal or by email. For treatment at a
+    direct-billing network hospital, the hospital sends the bill to us directly and you only submit the
+    claim form. Keep paper originals for 12 months in case we ask for them.
+  key_facts:
+    claim_documents: electronic_copies_and_direct_billing
+  page_start: 10
+  page_end: 10
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '7.2'
+  section: Claims
+  heading: Claim notification deadline
+  text: You must tell us about a claim and send the documents in Clause 7.1 within 180 days after the
+    treatment ends. If you miss the 180 day deadline because you were in hospital or otherwise unable
+    to act, tell us as soon as you reasonably can and explain the delay. Late claims without a reasonable
+    explanation may be refused.
+  key_facts:
+    claim_deadline_days: 180
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '7.3'
+  section: Claims
+  heading: How and when we pay
+  text: Once we have received all documents we reasonably need, we will pay an approved claim within 10
+    working days. At a direct-billing network hospital, we settle the approved amount with the hospital
+    directly, and you pay only the deductible, co-payment and any amount above the limits in Section 4.
+    Pre-authorisation is required for planned inpatient treatment above USD 5,000.
+  key_facts:
+    settlement_days: 10
+    preauthorisation_threshold_usd: 5000
+  page_start: 11
+  page_end: 11
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '8.1'
+  section: Renewal
+  heading: Renewal guarantee
+  text: We will offer to renew this policy each year if premiums are paid on time, even if you have made
+    claims. We may change the premium and the policy terms at renewal, and the version that applies after
+    renewal is the version in force on the renewal date. A claim for treatment before the renewal date
+    is assessed under the version that applied when the treatment happened.
+  key_facts: {}
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '8.2'
+  section: Renewal
+  heading: Maximum renewal age
+  text: This policy may be renewed up to the renewal date immediately before the insured person's 70th
+    birthday. Cover for that insured person ends on that renewal date and cannot be renewed beyond age
+    70. Other family members named on the schedule may continue if they remain within the age limit in
+    this clause and premiums continue to be paid.
+  key_facts:
+    max_renewal_age: 70
+  page_start: 12
+  page_end: 12
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '9.1'
+  section: General
+  heading: Premium grace period
+  text: If a renewal premium is not paid by the renewal date, you have a grace period of 30 days to pay
+    it. If the premium is paid within the 30 day grace period, cover continues without a break. If it
+    is not paid by the end of the grace period, the policy ends on the renewal date and treatment after
+    that date is not covered.
+  key_facts:
+    grace_period_days: 30
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: family-health
+  version: '2026'
+  clause_id: '9.2'
+  section: General
+  heading: Endorsements and order of precedence
+  text: An endorsement is a written change to this policy issued by Northstar Mutual. If an endorsement
+    conflicts with the main policy wording, the endorsement prevails for the people, period and subject
+    matter it states. A brochure, summary or frequently asked questions page does not change this policy;
+    if such a document conflicts with the policy wording, the policy wording prevails.
+  key_facts: {}
+  page_start: 13
+  page_end: 13
+  source_file: family-health-2026.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  effective_from_int: 20260101
+  effective_to_int: 20261231
+  fictional: true
+- product: trip-safe
+  version: '2024'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Overseas medical expenses
+  text: If you fall ill or are injured during a covered trip, we pay reasonable overseas medical expenses
+    up to USD 100,000 for each insured person for each trip. This limit applies to emergency treatment
+    only and does not cover treatment that can reasonably wait until you return home. The annual limit
+    wording in a health policy does not apply to this travel policy.
+  key_facts:
+    medical_limit_usd: 100000
+  page_start: 2
+  page_end: 2
+  source_file: trip-safe-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: trip-safe
+  version: '2024'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Trip cancellation
+  text: If you must cancel a covered trip before departure because of serious illness, we pay prepaid
+    travel and accommodation costs that you cannot recover, up to USD 5,000 for each insured person. You
+    must cancel as soon as you know you cannot travel and provide evidence of the amounts that were not
+    refunded.
+  key_facts:
+    cancellation_limit_usd: 5000
+  page_start: 3
+  page_end: 3
+  source_file: trip-safe-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: trip-safe
+  version: '2024'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Baggage
+  text: We pay up to USD 1,000 for baggage that is lost, stolen or damaged during a covered trip, subject
+    to a deductible of USD 100 for each claim. Cash, jewellery and business equipment are excluded. You
+    must report theft to the police within 24 hours and keep the report for your claim.
+  key_facts:
+    baggage_limit_usd: 1000
+    deductible_usd: 100
+  page_start: 4
+  page_end: 4
+  source_file: trip-safe-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: trip-safe
+  version: '2024'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay claims arising from a pre-existing medical condition that was diagnosed or treated
+    in the 12 months before you bought this travel policy, unless we accepted the condition in writing
+    before departure. This exclusion applies to medical expenses and to trip cancellation caused by that
+    condition.
+  key_facts:
+    preexisting_lookback_months: 12
+  page_start: 5
+  page_end: 5
+  source_file: trip-safe-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: trip-safe
+  version: '2024'
+  clause_id: '7.1'
+  section: Claims
+  heading: Claim documents and deadline
+  text: Send the completed claim form, receipts and supporting reports within 30 days after you return
+    from the trip. Electronic copies are accepted for this travel policy. If you miss the 30 day deadline,
+    explain the delay when you submit the claim; late claims without a reasonable explanation may be refused.
+  key_facts:
+    claim_deadline_days: 30
+  page_start: 6
+  page_end: 6
+  source_file: trip-safe-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: trip-safe
+  version: '2024'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: No illness waiting period
+  text: This travel policy has no illness waiting period. Cover for emergency medical treatment starts
+    when your covered trip begins, provided the policy was bought before departure. The illness waiting
+    period in a Family Health policy does not apply to this Trip Safe policy, and the two products must
+    not be confused.
+  key_facts:
+    illness_waiting_days: 0
+  page_start: 7
+  page_end: 7
+  source_file: trip-safe-2024.pdf
+  doc_type: policy_wording
+  status: superseded
+  authority: policy
+  effective_from: '2024-01-01'
+  effective_to: '2024-12-31'
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  fictional: true
+- product: trip-safe
+  version: '2025'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Overseas medical expenses
+  text: If you fall ill or are injured during a covered trip, we pay reasonable overseas medical expenses
+    up to USD 150,000 for each insured person for each trip. This limit applies to emergency treatment
+    only and does not cover treatment that can reasonably wait until you return home. The annual limit
+    wording in a health policy does not apply to this travel policy.
+  key_facts:
+    medical_limit_usd: 150000
+  page_start: 2
+  page_end: 2
+  source_file: trip-safe-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: trip-safe
+  version: '2025'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Trip cancellation
+  text: If you must cancel a covered trip before departure because of serious illness, we pay prepaid
+    travel and accommodation costs that you cannot recover, up to USD 5,000 for each insured person. You
+    must cancel as soon as you know you cannot travel and provide evidence of the amounts that were not
+    refunded.
+  key_facts:
+    cancellation_limit_usd: 5000
+  page_start: 3
+  page_end: 3
+  source_file: trip-safe-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: trip-safe
+  version: '2025'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Baggage
+  text: We pay up to USD 1,500 for baggage that is lost, stolen or damaged during a covered trip, subject
+    to a deductible of USD 100 for each claim. Cash, jewellery and business equipment are excluded. You
+    must report theft to the police within 24 hours and keep the report for your claim.
+  key_facts:
+    baggage_limit_usd: 1500
+    deductible_usd: 100
+  page_start: 4
+  page_end: 4
+  source_file: trip-safe-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: trip-safe
+  version: '2025'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: Pre-existing conditions
+  text: We do not pay claims arising from a pre-existing medical condition that was diagnosed or treated
+    in the 12 months before you bought this travel policy, unless we accepted the condition in writing
+    before departure. This exclusion applies to medical expenses and to trip cancellation caused by that
+    condition.
+  key_facts:
+    preexisting_lookback_months: 12
+  page_start: 5
+  page_end: 5
+  source_file: trip-safe-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: trip-safe
+  version: '2025'
+  clause_id: '7.1'
+  section: Claims
+  heading: Claim documents and deadline
+  text: Send the completed claim form, receipts and supporting reports within 45 days after you return
+    from the trip. Electronic copies are accepted for this travel policy. If you miss the 45 day deadline,
+    explain the delay when you submit the claim; late claims without a reasonable explanation may be refused.
+  key_facts:
+    claim_deadline_days: 45
+  page_start: 6
+  page_end: 6
+  source_file: trip-safe-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: trip-safe
+  version: '2025'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: No illness waiting period
+  text: This travel policy has no illness waiting period. Cover for emergency medical treatment starts
+    when your covered trip begins, provided the policy was bought before departure. The illness waiting
+    period in a Family Health policy does not apply to this Trip Safe policy, and the two products must
+    not be confused.
+  key_facts:
+    illness_waiting_days: 0
+  page_start: 7
+  page_end: 7
+  source_file: trip-safe-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: home-guard
+  version: '2025'
+  clause_id: '4.1'
+  section: Benefits
+  heading: Dwelling limit
+  text: The most we will pay to repair or rebuild the insured home after fire, storm or flood damage is
+    USD 500,000 for each insured property in one policy year. This dwelling limit is not a medical annual
+    limit and does not apply to any health or travel policy. Contents are covered separately under Clause
+    4.2 of this home policy.
+  key_facts:
+    dwelling_limit_usd: 500000
+  page_start: 2
+  page_end: 2
+  source_file: home-guard-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: home-guard
+  version: '2025'
+  clause_id: '4.2'
+  section: Benefits
+  heading: Contents limit
+  text: We pay up to USD 80,000 for household contents that are damaged by an insured event at the insured
+    address. A single item worth more than USD 5,000 must be listed on the policy schedule to be covered
+    above that amount. Money, business stock and motor vehicles are not covered as contents under this
+    clause.
+  key_facts:
+    contents_limit_usd: 80000
+    single_item_limit_usd: 5000
+  page_start: 3
+  page_end: 3
+  source_file: home-guard-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: home-guard
+  version: '2025'
+  clause_id: '4.3'
+  section: Benefits
+  heading: Deductible
+  text: You pay the first USD 1,000 of each claim under this home policy. The deductible applies once
+    to each separate insured event, not once per policy year. It is deducted from the amount we would
+    otherwise pay and does not reduce the dwelling limit in Clause 4.1 or the contents limit in Clause
+    4.2.
+  key_facts:
+    deductible_usd: 1000
+  page_start: 4
+  page_end: 4
+  source_file: home-guard-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: home-guard
+  version: '2025'
+  clause_id: '5.1'
+  section: Exclusions
+  heading: Gradual damage and wear
+  text: We do not pay for gradual damage, wear and tear, rust, rot, or damage caused by a leak that continued
+    for more than 14 days after it should reasonably have been discovered. Sudden and accidental escape
+    of water from a fixed pipe is assessed under Section 4 if you act promptly to limit the damage.
+  key_facts:
+    leak_discovery_days: 14
+  page_start: 5
+  page_end: 5
+  source_file: home-guard-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: home-guard
+  version: '2025'
+  clause_id: '7.1'
+  section: Claims
+  heading: Claim documents and deadline
+  text: Tell us about loss or damage as soon as reasonably possible and send the claim form, photographs
+    and repair estimates within 60 days after the event. Do not dispose of damaged property before we
+    have had a reasonable chance to inspect it, unless keeping it would be unsafe or unhygienic.
+  key_facts:
+    claim_deadline_days: 60
+  page_start: 6
+  page_end: 6
+  source_file: home-guard-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+- product: home-guard
+  version: '2025'
+  clause_id: '3.2'
+  section: Waiting periods
+  heading: Flood waiting period
+  text: Cover for flood damage starts 30 days after the policy start date. This flood waiting period applies
+    only to this home policy and only to flood; fire and storm cover start on the policy start date. It
+    is not an illness waiting period and has nothing to do with any health policy.
+  key_facts:
+    flood_waiting_days: 30
+  page_start: 7
+  page_end: 7
+  source_file: home-guard-2025.pdf
+  doc_type: policy_wording
+  status: current
+  authority: policy
+  effective_from: '2025-01-01'
+  effective_to: '2025-12-31'
+  effective_from_int: 20250101
+  effective_to_int: 20251231
+  fictional: true
+supporting_documents:
+- doc_id: endorsement-2024-dental-rider
+  doc_type: endorsement
+  product: family-health
+  applies_to_versions:
+  - '2024'
+  - '2025'
+  requires_purchase: true
+  status: superseded
+  authority: endorsement
+  effective_from: '2024-01-01'
+  effective_to: '2025-12-31'
+  source_file: endorsement-2024-dental-rider.pdf
+  pages: 2
+  text: Dental Rider endorsement. This endorsement applies only where the policy schedule shows the Dental
+    Rider and the extra premium has been paid. Eligible dental treatment is reimbursed at 50 percent of
+    reasonable charges, up to USD 1,000 in each policy year, after a dental waiting period of 90 days.
+    Orthodontics and implants are excluded. If this endorsement conflicts with Clause 5.4 of the main
+    wording, this endorsement prevails for rider holders.
+  key_facts:
+    dental_limit_usd: 1000
+    dental_copay_percent: 50
+    dental_waiting_days: 90
+- doc_id: endorsement-2026-direct-billing
+  doc_type: endorsement
+  product: family-health
+  applies_to_versions:
+  - '2026'
+  requires_purchase: false
+  status: current
+  authority: endorsement
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  source_file: endorsement-2026-direct-billing.pdf
+  pages: 2
+  text: Direct-billing endorsement. At a Northstar Mutual direct-billing network hospital, we settle the
+    approved amount with the hospital directly and the insured person pays only the deductible, co-payment
+    and amounts above the policy limits. Pre-authorisation is required for planned inpatient treatment
+    above USD 5,000. Approved claims are paid within 10 working days after we receive all documents we
+    reasonably need.
+  key_facts:
+    preauthorisation_threshold_usd: 5000
+    settlement_days: 10
+- doc_id: brochure-family-health-2026
+  doc_type: brochure
+  product: family-health
+  applies_to_versions:
+  - '2026'
+  requires_purchase: false
+  status: current
+  authority: marketing_summary
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  source_file: family-health-brochure-2026.pdf
+  pages: 4
+  text: Family Health 2026 at a glance. Annual limit USD 500,000. Illness waiting period 30 days. Basic
+    dental included up to USD 1,500. Unlimited panel telemedicine. This brochure is a summary only and
+    does not change the policy wording; always check the clause that applies to your policy version before
+    relying on a number in this brochure.
+  key_facts:
+    annual_limit_usd: 500000
+    illness_waiting_days: 30
+    dental_limit_usd: 1500
+- doc_id: faq-family-health-web
+  doc_type: faq
+  product: family-health
+  applies_to_versions:
+  - '2022'
+  - '2023'
+  - '2024'
+  - '2025'
+  - '2026'
+  requires_purchase: false
+  status: current
+  authority: faq
+  effective_from: '2026-01-01'
+  effective_to: '2026-12-31'
+  source_file: family-health-faq.pdf
+  pages: 3
+  text: Frequently asked questions. What is the annual limit? The annual limit is USD 200,000 for each
+    insured person. How long is the illness waiting period? It depends on your policy version, so check
+    Clause 3.2 of your wording. How do I claim? Send the claim form and the documents listed in Clause
+    7.1 of your policy version.
+  key_facts:
+    annual_limit_usd_stated: 200000
+  intentional_error:
+    field: annual_limit_usd
+    stated: 200000
+    correct_by_version:
+      '2022': 200000
+      '2023': 200000
+      '2024': 300000
+      '2025': 300000
+      '2026': 500000
+    note: 'Deliberately stale number copied from the 2022/2023 wording. Teaches: FAQ never overrides policy
+      wording (Clause 9.2). The error is labelled here in source data only, not in the rendered PDF.'

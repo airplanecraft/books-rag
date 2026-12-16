@@ -1,14 +1,29 @@
-# Placeholder — versions are pinned from real recorded runs as chapters land.
-# Do not install from this file yet.
+# Pinned versions verified for edition 2026-12 (verified 2026-12-15,
+# Python 3.12.3). These match the book's copyright page. Install only
+# what the chapter you are running needs; each chapter README names its
+# subset. Chapter 1 needs none of this. No paid API key is required.
 #
-# Versions verified in the pre-writing spike (2026-12-15, constrained test machine):
-#   langchain-core 1.9.5
-#   langchain-qdrant 1.2.0
-#   qdrant-client 1.15.1
-#   langgraph 1.3.3
-#   langgraph-checkpoint-sqlite 3.2.0
-#   pypdf 7.4.0
-#   pdfplumber 0.11.11
-#   sentence-transformers 6.3.0 (reranker path)
-#   Ollama 0.40.22 serving qwen3-embedding:0.6b and a Qwen3-4B Q4_K_M GGUF
-# Final pins are locked per chapter during recording.
+# Components and orchestration (chapters 5-8, 12, 14)
+langchain-core==1.9.5
+langgraph==1.3.3
+langgraph-checkpoint-sqlite==3.2.0
+# Vector store (chapters 6, 7, 13, 14)
+langchain-qdrant==1.2.0
+qdrant-client==1.15.1
+# Parsing (chapter 3)
+pypdf==7.4.0
+pdfplumber==0.11.11
+# Source data (chapter 2 onward)
+PyYAML==6.0.1
+# Optional reranker path only (chapter 11); about 2.8 GB with runtime.
+# The main line does not need it.
+sentence-transformers==6.3.0
+# Example-PDF generation only (chapter 3 and corpus/generate_pdfs.py);
+# not part of the parsing main line.
+reportlab==5.1.3
+#
+# Models are not pip packages. Ollama serves qwen3-embedding:0.6b
+# (639 MB) and a Qwen3-4B Q4_K_M chat model (about 2.5 GB); the
+# optional Qwen3-Reranker-0.6B runs locally through
+# sentence-transformers. Offline replay (chNN/offline.py) needs no
+# model download at all.

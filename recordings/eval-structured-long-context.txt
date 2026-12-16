@@ -1,0 +1,42 @@
+Model qwen3:4b, think off, temperature 0. Baselines are the recorded chapter 7 / 10 runs; only the named change differs.
+
+Extraction, JSON-schema format (chapter 7 cases):
+  explicit        -> 2024   <-- differs
+      wrong fields: purchase_date=2024 (expected None)
+  seam-after      -> 2024   <-- differs
+      wrong fields: version=2024 (expected None)
+  seam-before     -> 2023   <-- differs
+      wrong fields: version=2023 (expected None)
+  month-dates     -> 2023   <-- differs
+      wrong fields: version=2023 (expected None)
+  treatment-only  -> 2024   <-- differs
+      wrong fields: version=2024 (expected None)
+  missing         -> ask: which version, or when was the policy bought or renewed?
+  planted-number  -> 2024   <-- differs
+      wrong fields: purchase_date=2024 (expected None)
+  other-product   -> 2025   <-- differs
+      wrong fields: purchase_date=2025 (expected None); treatment_date=2025-04-01 (expected None)
+  relative-date   -> ask: which version, or when was the policy bought or renewed?
+  year-only       -> 2022   <-- differs
+      wrong fields: treatment_date=2022-02 (expected None)
+  score: 41 of 50 fields, 9 of 10 decisions
+  recorded baseline, format=json only: 41 of 50 fields, 10 of 10 decisions
+
+Answer drafting, JSON-schema format, chapter 10 packs:
+  citation_support           23/23   (recorded 23/24)
+  number_precision           11/12   (recorded 12/12)
+  number_coverage            11/20   (recorded 12/20)
+  version_declaration        23/23   (recorded 14/23)
+  answered_when_answerable   22/24   (recorded 14/24)
+  refusal_stage_two          4/6   (recorded 5/6)
+  draft seconds total 1344 over 25 calls
+
+Long-context baseline, whole wording, no retrieval:
+  citation_support           17/24   (recorded 23/24)
+  number_precision           13/15   (recorded 12/12)
+  number_coverage            13/21   (recorded 12/20)
+  version_declaration        16/24   (recorded 14/23)
+  answered_when_answerable   10/24   (recorded 14/24)
+  refusal_stage_two          4/6   (recorded 5/6)
+  draft seconds total 1758 over 30 calls
+  note: citation check is weaker here - every clause of the version is in the pack, so 'in pack' proves less; citation_support still requires the expected clause at the corpus page.

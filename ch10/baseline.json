@@ -1,0 +1,11 @@
+{
+ "subset": "36 gold questions, first N per category",
+ "system": "chapter 8, unchanged",
+ "gated": {
+  "citation_support": 0.958333,
+  "number_precision": 1.0,
+  "version_declaration": 0.608695,
+  "refusal_stage_two": 0.833333,
+  "clarification": 1.0
+ }
+}

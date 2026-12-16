@@ -1,0 +1,9 @@
+Chat model: qwen3:4b (think false, temperature 0). Embedding: qwen3-embedding:0.6b.
+Subset: all 24 gold questions of the three harder classes.
+Product given as context; versions read from the question.
+
+  cross_version_compare      10 questions: answered 8, refused 2
+  multi_hop                   8 questions: answered 5, refused 3
+  version_unknown_clarify     6 questions: clarified 6
+
+Every run saved to ch12/results.json for offline scoring.

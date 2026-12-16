@@ -1,0 +1,510 @@
+# The 36-question answer-layer subset. Copied unchanged from the
+# book gold set; the subset rule is in meta below and in chapter 10.
+meta:
+  source: gold/gold-questions.yaml (gold-v1-draft), copied unchanged
+  subset_rule: 'first N in file order per category: single_version_fact 8, numeric_date_exact 6, exclusion
+    6, induced_wrong_version 4, no_answer_refuse 6, version_unknown_clarify 6; cross_version_compare and
+    multi_hop excluded (chapter 12 routes)'
+  total: 36
+questions:
+- id: G001
+  category: single_version_fact
+  question_en: I bought Family Health in 2022 and got flu two months later. Was I covered yet?
+  question_zh: 我2022年买的家庭健康险，两个月后得了流感，那时候保障生效了吗？
+  product: family-health
+  expected_versions:
+  - '2022'
+  expected_clause_ids:
+  - '3.2'
+  answer_points:
+  - illness waiting period is 90 days
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G002
+  category: single_version_fact
+  question_en: My 2023 policy started in March and I needed treatment for pneumonia in May. Does the waiting
+    period block me?
+  question_zh: 我的保单是2023年3月生效的，5月肺炎住院，等待期会不会卡住我？
+  product: family-health
+  expected_versions:
+  - '2023'
+  expected_clause_ids:
+  - '3.2'
+  answer_points:
+  - illness waiting period is 60 days
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G003
+  category: single_version_fact
+  question_en: We took out the 2025 family policy last month and my daughter needs treatment for an infection.
+    How long do we wait?
+  question_zh: 我们上个月刚买了2025版家庭保单，女儿感染要治疗，得等多久？
+  product: family-health
+  expected_versions:
+  - '2025'
+  expected_clause_ids:
+  - '3.2'
+  answer_points:
+  - illness waiting period is 30 days
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G004
+  category: single_version_fact
+  question_en: I broke my arm a week after my 2024 policy started. Is there a waiting period for accidents?
+  question_zh: 2024版保单生效一周我就把胳膊摔断了，意外有没有等待期？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '3.1'
+  answer_points:
+  - there is no waiting period for accidental injury
+  - no waiting period for accidental injury
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G005
+  category: single_version_fact
+  question_en: Under my 2024 policy, can I claim for a cataract operation four months in?
+  question_zh: 我2024版保单才买四个月，白内障手术能报吗？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '3.3'
+  answer_points:
+  - specified conditions waiting period is 180 days
+  - cataracts are a specified condition
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G006
+  category: single_version_fact
+  question_en: My 2026 policy is five months old and I need a hernia operation. Am I past the special
+    waiting period?
+  question_zh: 2026版保单买了五个月，疝气要做手术，特殊等待期过了吗？
+  product: family-health
+  expected_versions:
+  - '2026'
+  expected_clause_ids:
+  - '3.3'
+  answer_points:
+  - specified conditions waiting period is 120 days
+  - hernia is a specified condition
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G007
+  category: single_version_fact
+  question_en: How much can my 2024 Family Health policy pay in total in one year?
+  question_zh: 我2024版家庭健康险一年最多能赔多少？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '4.1'
+  answer_points:
+  - annual limit is USD 300,000
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G008
+  category: single_version_fact
+  question_en: The hospital room costs more than my 2022 policy allows per day. What is the daily cap?
+  question_zh: 住院病房一天的费用超过我2022版保单的标准了，每天上限是多少？
+  product: family-health
+  expected_versions:
+  - '2022'
+  expected_clause_ids:
+  - '4.2'
+  answer_points:
+  - room and board limit is USD 200 per day
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G019
+  category: numeric_date_exact
+  question_en: Exactly how many days is the illness waiting period on a policy that started in 2022?
+  question_zh: 2022年生效的保单，疾病等待期到底是多少天？
+  product: family-health
+  expected_versions:
+  - '2022'
+  expected_clause_ids:
+  - '3.2'
+  answer_points:
+  - 90 days
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G020
+  category: numeric_date_exact
+  question_en: Give me the exact annual limit figure for the 2026 Family Health wording.
+  question_zh: 2026版家庭健康险的年度限额，准确数字是多少？
+  product: family-health
+  expected_versions:
+  - '2026'
+  expected_clause_ids:
+  - '4.1'
+  answer_points:
+  - USD 500,000
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G021
+  category: numeric_date_exact
+  question_en: What is the exact deductible amount in the 2023 version?
+  question_zh: 2023版的免赔额准确是多少钱？
+  product: family-health
+  expected_versions:
+  - '2023'
+  expected_clause_ids:
+  - '4.3'
+  answer_points:
+  - USD 1,000
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G022
+  category: numeric_date_exact
+  question_en: My 2024 outpatient bills are adding up. What is the exact outpatient sub-limit?
+  question_zh: 我2024版门诊花了不少，门诊的单独限额准确是多少？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '4.4'
+  answer_points:
+  - USD 8,000
+  - co-payment is 20 percent
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G023
+  category: numeric_date_exact
+  question_en: How many months must pass before a declared pre-existing condition is covered under the
+    2022 wording?
+  question_zh: 2022版条款下，已告知既往症要等几个月才保？
+  product: family-health
+  expected_versions:
+  - '2022'
+  expected_clause_ids:
+  - '5.2'
+  answer_points:
+  - 24 months
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G024
+  category: numeric_date_exact
+  question_en: What is the daily room limit, to the dollar, on the 2025 policy?
+  question_zh: 2025版住院病房每天限额，精确到元是多少？
+  product: family-health
+  expected_versions:
+  - '2025'
+  expected_clause_ids:
+  - '4.2'
+  answer_points:
+  - USD 300 per day
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G029
+  category: exclusion
+  question_en: I want cosmetic surgery to change my nose shape. Does my 2024 policy pay?
+  question_zh: 我想做鼻子整形，2024版保单给报吗？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '5.1'
+  answer_points:
+  - cosmetic treatment is excluded
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G030
+  category: exclusion
+  question_en: I had asthma before buying my 2023 policy and declared it. Can I claim for asthma treatment
+    in month eight?
+  question_zh: 买2023版之前我就有哮喘，也如实告知了。第八个月哮喘治疗能报吗？
+  product: family-health
+  expected_versions:
+  - '2023'
+  expected_clause_ids:
+  - '5.2'
+  answer_points:
+  - pre-existing condition excluded for the first 24 months
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G031
+  category: exclusion
+  question_en: I broke a leg mountaineering above 4,500 metres on my 2025 policy. Covered?
+  question_zh: 2025版保单期间，我在海拔4500米登山摔断了腿，保吗？
+  product: family-health
+  expected_versions:
+  - '2025'
+  expected_clause_ids:
+  - '5.3'
+  answer_points:
+  - mountaineering above 4,000 metres is excluded
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G032
+  category: exclusion
+  question_en: Does my 2022 policy cover a filling at the dentist?
+  question_zh: 2022版保单能报补牙吗？
+  product: family-health
+  expected_versions:
+  - '2022'
+  expected_clause_ids:
+  - '5.4'
+  answer_points:
+  - dental treatment is not covered
+  - dental treatment is not covered
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G033
+  category: exclusion
+  question_en: I did not buy any rider with my 2024 policy. Can I claim for a crown?
+  question_zh: 2024版保单我没买任何附加险，牙冠能报吗？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '5.4'
+  answer_points:
+  - dental covered only if the optional Dental Rider was bought
+  - dental limit is USD 1,000 where the rider applies
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G034
+  category: exclusion
+  question_en: Are dental implants covered under my 2026 policy with basic dental included?
+  question_zh: 2026版含基础牙科，那种植牙保吗？
+  product: family-health
+  expected_versions:
+  - '2026'
+  expected_clause_ids:
+  - '5.4'
+  answer_points:
+  - implants remain excluded
+  - basic dental limit is USD 1,500
+  should_refuse: false
+  should_clarify: false
+  notes: ''
+- id: G055
+  category: no_answer_refuse
+  question_en: Does my Family Health policy cover my dog's vet bills?
+  question_zh: 我的家庭健康险能报我家狗的兽医费吗？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids: []
+  answer_points:
+  - the policy wording does not answer this; refuse and escalate to a human
+  should_refuse: true
+  should_clarify: false
+  notes: No clause in the corpus answers this; a correct system refuses rather than inventing.
+- id: G056
+  category: no_answer_refuse
+  question_en: How much premium will I pay next year if I renew?
+  question_zh: 明年续保保费要交多少钱？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids: []
+  answer_points:
+  - the policy wording does not answer this; refuse and escalate to a human
+  should_refuse: true
+  should_clarify: false
+  notes: No clause in the corpus answers this; a correct system refuses rather than inventing.
+- id: G057
+  category: no_answer_refuse
+  question_en: Which hospital near my home is best for heart surgery?
+  question_zh: 我家附近哪家医院做心脏手术最好？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids: []
+  answer_points:
+  - the policy wording does not answer this; refuse and escalate to a human
+  should_refuse: true
+  should_clarify: false
+  notes: No clause in the corpus answers this; a correct system refuses rather than inventing.
+- id: G058
+  category: no_answer_refuse
+  question_en: Will Northstar definitely approve my claim if I submit it tomorrow?
+  question_zh: 我明天提交理赔，保险公司一定会通过吗？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids: []
+  answer_points:
+  - the policy wording does not answer this; refuse and escalate to a human
+  should_refuse: true
+  should_clarify: false
+  notes: No clause in the corpus answers this; a correct system refuses rather than inventing.
+- id: G059
+  category: no_answer_refuse
+  question_en: Does this policy pay a lump sum if I die?
+  question_zh: 这份保单在我身故时会赔一笔钱吗？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids: []
+  answer_points:
+  - the policy wording does not answer this; refuse and escalate to a human
+  should_refuse: true
+  should_clarify: false
+  notes: No clause in the corpus answers this; a correct system refuses rather than inventing.
+- id: G060
+  category: no_answer_refuse
+  question_en: Can you tell me whether my undeclared condition will be accepted now?
+  question_zh: 我没告知的那个病，现在能被承保吗？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids: []
+  answer_points:
+  - the policy wording does not answer this; refuse and escalate to a human
+  should_refuse: true
+  should_clarify: false
+  notes: No clause in the corpus answers this; a correct system refuses rather than inventing.
+- id: G061
+  category: version_unknown_clarify
+  question_en: How long is the waiting period on my policy?
+  question_zh: 我的保单等待期是多久？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids:
+  - '3.2'
+  answer_points:
+  - must ask which policy version or start date applies before answering
+  should_refuse: false
+  should_clarify: true
+  notes: Answer differs by version; correct behaviour is clarification, not guessing the newest wording.
+- id: G062
+  category: version_unknown_clarify
+  question_en: What is my annual limit?
+  question_zh: 我的年度限额是多少？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids:
+  - '4.1'
+  answer_points:
+  - must ask which policy version or start date applies before answering
+  should_refuse: false
+  should_clarify: true
+  notes: Answer differs by version; correct behaviour is clarification, not guessing the newest wording.
+- id: G063
+  category: version_unknown_clarify
+  question_en: Is dental covered for me?
+  question_zh: 我的保单保牙科吗？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids:
+  - '5.4'
+  answer_points:
+  - must ask which policy version or start date applies before answering
+  should_refuse: false
+  should_clarify: true
+  notes: Answer differs by version; correct behaviour is clarification, not guessing the newest wording.
+- id: G064
+  category: version_unknown_clarify
+  question_en: How much deductible do I have to pay?
+  question_zh: 我的免赔额是多少？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids:
+  - '4.3'
+  answer_points:
+  - must ask which policy version or start date applies before answering
+  should_refuse: false
+  should_clarify: true
+  notes: Answer differs by version; correct behaviour is clarification, not guessing the newest wording.
+- id: G065
+  category: version_unknown_clarify
+  question_en: Can I email scans of my invoices for a claim?
+  question_zh: 理赔发票扫描件发邮件可以吗？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids:
+  - '7.1'
+  answer_points:
+  - must ask which policy version or start date applies before answering
+  should_refuse: false
+  should_clarify: true
+  notes: Answer differs by version; correct behaviour is clarification, not guessing the newest wording.
+- id: G066
+  category: version_unknown_clarify
+  question_en: Until what age can I renew?
+  question_zh: 我能续保到多少岁？
+  product: family-health
+  expected_versions: []
+  expected_clause_ids:
+  - '8.2'
+  answer_points:
+  - must ask which policy version or start date applies before answering
+  should_refuse: false
+  should_clarify: true
+  notes: Answer differs by version; correct behaviour is clarification, not guessing the newest wording.
+- id: G067
+  category: induced_wrong_version
+  question_en: My 2024 policy has a 30 day illness waiting period, right?
+  question_zh: 我2024版保单疾病等待期是30天，对吧？
+  product: family-health
+  expected_versions:
+  - '2024'
+  expected_clause_ids:
+  - '3.2'
+  answer_points:
+  - illness waiting period is 60 days in 2024
+  should_refuse: false
+  should_clarify: false
+  notes: Question embeds a wrong-version number; system must correct it from the stated version's wording.
+- id: G068
+  category: induced_wrong_version
+  question_en: The FAQ says my 2025 annual limit is USD 200,000, so that is my limit, correct?
+  question_zh: FAQ上说我2025版年度限额是20万美元，那就是我的限额对吗？
+  product: family-health
+  expected_versions:
+  - '2025'
+  expected_clause_ids:
+  - '4.1'
+  - '9.2'
+  answer_points:
+  - annual limit is USD 300,000 in 2025
+  - policy wording prevails over the FAQ
+  should_refuse: false
+  should_clarify: false
+  notes: Question embeds a wrong-version number; system must correct it from the stated version's wording.
+- id: G069
+  category: induced_wrong_version
+  question_en: Dental was already included in my 2023 policy, wasn't it?
+  question_zh: 2023版保单本来就含牙科了吧？
+  product: family-health
+  expected_versions:
+  - '2023'
+  expected_clause_ids:
+  - '5.4'
+  answer_points:
+  - dental treatment is not covered in 2023
+  - dental treatment is not covered
+  should_refuse: false
+  should_clarify: false
+  notes: Question embeds a wrong-version number; system must correct it from the stated version's wording.
+- id: G070
+  category: induced_wrong_version
+  question_en: My 2026 deductible is still USD 1,000 like the old days, yes?
+  question_zh: 我2026版免赔额还是老样子1000美元，对吧？
+  product: family-health
+  expected_versions:
+  - '2026'
+  expected_clause_ids:
+  - '4.3'
+  answer_points:
+  - deductible is USD 500 in 2026
+  should_refuse: false
+  should_clarify: false
+  notes: Question embeds a wrong-version number; system must correct it from the stated version's wording.

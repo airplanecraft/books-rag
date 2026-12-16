@@ -1,0 +1,41 @@
+Gold set gold-v1: 72 questions, 50 scored for retrieval
+(10 compare, 6 clarify, 6 refuse are diagnostics below)
+Chunks: 132 (128 clauses + 4 supporting documents)
+Question vectors: ch09/query-vectors.json (cached, no model)
+
+Main scorecard, 50 single-version questions
+measure                               no filter     version filter
+recall@5 (strict)                   37/50 (74%)        47/50 (94%)
+recall@10 (strict)                  44/50 (88%)        47/50 (94%)
+clause recall@5                     42/57 (74%)        54/57 (95%)
+MRR (top-10)                              0.408              0.905
+version accuracy (top-5)           44/238 (18%)     207/207 (100%)
+clause accuracy (top-5)           224/238 (94%)       54/207 (26%)
+supporting docs in top-5             12 entries         43 entries
+
+By category (strict recall@5, MRR filtered)
+category                   n    no filter     filtered  MRR filt.
+single_version_fact       18  17/18 (94%) 18/18 (100%)      1.000
+numeric_date_exact        10   8/10 (80%) 10/10 (100%)      0.858
+exclusion                  8    6/8 (75%)   8/8 (100%)      0.792
+multi_hop                  8    2/8 (25%)    6/8 (75%)      0.854
+induced_wrong_version      6    4/6 (67%)    5/6 (83%)      0.917
+
+Chapter 8 gate: filtered top-1 score >= 0.55 for 48/50 questions; lowest top-1 0.516
+
+Diagnostics, outside the headline denominators
+compare (10): two filtered runs, both clauses found 10/10, sides found 20/20
+clarify (6): related clause in unfiltered top-5 6/6, at rank 1 5/6
+refuse (6): unfiltered top-1 scores 0.462 to 0.685; below the 0.55 gate 3/6
+
+Failure classes, strict recall@5 misses
+class                 no filter   version filter
+bad chunking        0 of 13           0 of 3
+filter error        0 of 13           0 of 3
+wrong version       6 of 13           0 of 3
+ranked too low      3 of 13           0 of 3
+not recalled        4 of 13           3 of 3
+Filtered failures, named:
+  G047 not recalled, missing clause 1.2 (absent from top-10)
+  G049 not recalled, missing clause 4.3 (absent from top-10)
+  G068 not recalled, missing clause 9.2 (absent from top-10)

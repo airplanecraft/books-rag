@@ -1,0 +1,21 @@
+Corpus inventory (12 documents):
+  family-health  2022      2022-01-01 to 2022-12-31  superseded  policy_wording  clauses=22
+  family-health  2023      2023-01-01 to 2023-12-31  superseded  policy_wording  clauses=22
+  family-health  2024      2024-01-01 to 2024-12-31  superseded  policy_wording  clauses=22
+  family-health  2025      2025-01-01 to 2025-12-31  superseded  policy_wording  clauses=22
+  family-health  2026      2026-01-01 to 2026-12-31  current     policy_wording  clauses=22
+  trip-safe      2024      2024-01-01 to 2024-12-31  superseded  policy_wording  clauses=6
+  trip-safe      2025      2025-01-01 to 2025-12-31  current     policy_wording  clauses=6
+  home-guard     2025      2025-01-01 to 2025-12-31  current     policy_wording  clauses=6
+  family-health  2024-2025 2024-01-01 to 2025-12-31  superseded  endorsement     clauses=0
+  family-health  2026      2026-01-01 to 2026-12-31  current     endorsement     clauses=0
+  family-health  2026      2026-01-01 to 2026-12-31  current     brochure        clauses=0
+  family-health  web-2026  2026-01-01 to 2026-12-31  current     faq             clauses=0
+Clauses: 128 total (family-health 110, trip-safe 12, home-guard 6)
+Supporting documents: 4
+
+Unique keys product+version+clause_id: 128 of 128
+Clause 3.2 appears 8 times across products
+  trip-safe 2024 §3.2: waiting period 0 days
+  home-guard 2025 §4.1: dwelling limit USD 500,000
+Clause number alone is not a key. Product and version come first.

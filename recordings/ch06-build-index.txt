@@ -1,0 +1,21 @@
+Vectors: qwen3-embedding:0.6b, 1024 numbers each, cached from chapter 5
+Collection 'clauses' built in local mode at workspace/qdrant-clauses
+Points stored: 132 (128 clauses + 4 supporting documents)
+Points by product: family-health 114, home-guard 6, trip-safe 12
+
+One point's payload, Family Health 2024 Clause 3.2:
+  product: family-health
+  version: 2024
+  clause_id: 3.2
+  section: Waiting periods
+  heading: Illness waiting period
+  doc_type: policy_wording
+  authority: policy
+  status: superseded
+  effective_from_int: 20240101
+  effective_to_int: 20241231
+  page_start: 5
+  source_file: family-health-2024.pdf
+
+The vector finds neighbours. The payload says which
+product and version a neighbour is allowed to be.

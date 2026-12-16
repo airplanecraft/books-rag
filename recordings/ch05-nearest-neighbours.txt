@@ -1,0 +1,39 @@
+Ranking 132 chunks by cosine similarity alone.
+No product filter. No version filter. That is the point.
+
+Q (English): How long is the waiting period before coverage starts?
+  1  home-guard     2025  3.2    0.7217  Flood waiting period
+  2  family-health  2023  3.2    0.6871  Illness waiting period
+  3  family-health  2024  3.2    0.6871  Illness waiting period
+  4  family-health  2025  3.2    0.6860  Illness waiting period
+  5  family-health  2026  3.2    0.6860  Illness waiting period
+
+The same clause in five versions, same question:
+  version  waiting period  score   rank of 132
+  2022      90 days       0.6816  6
+  2023      60 days       0.6871  2
+  2024      60 days       0.6871  3
+  2025      30 days       0.6860  4
+  2026      30 days       0.6860  5
+Spread across the five versions: 0.0055
+Best different clause scores 0.6597.
+Similarity found the clause. It cannot pick the version.
+
+Q (Chinese): 等待期是多久？投保后多久开始生效？
+  1  home-guard     2025  3.2    0.6169  Flood waiting period
+  2  family-health  2022  3.3    0.6029  Specified conditions waiting period
+  3  family-health  2023  3.3    0.6029  Specified conditions waiting period
+  4  family-health  2024  3.3    0.6029  Specified conditions waiting period
+  5  family-health  2025  3.3    0.5984  Specified conditions waiting period
+
+Q (Chinese): 牙科治疗保不保？
+  1  family-health  2024  5.4    0.6762  Dental treatment
+  2  family-health  2025  5.4    0.6762  Dental treatment
+  3  family-health  2026  5.4    0.6726  Dental treatment
+
+Same English question, no instruction prefix:
+  1  home-guard     2025  3.2    0.6123  Flood waiting period
+  2  family-health  2025  3.3    0.5739  Specified conditions waiting period
+  3  family-health  2026  3.3    0.5739  Specified conditions waiting period
+Top score with prefix 0.7217, without 0.6123.
+Query vectors saved to ch05/query-vectors.json for offline replay.

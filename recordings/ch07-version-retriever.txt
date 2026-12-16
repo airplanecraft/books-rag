@@ -1,0 +1,35 @@
+Store rebuilt: 132 points.
+Question G001: I bought Family Health in 2022 and got flu two months later. Was I covered yet?
+Expected: family-health 2022 clause 3.2
+
+Most similar first, no filter, top-5:
+  1. 0.596  trip-safe 2024 clause 3.2
+  2. 0.596  trip-safe 2025 clause 3.2
+  3. 0.580  family-health 2024 clause 3.2
+  4. 0.580  family-health 2023 clause 3.2
+  5. 0.579  family-health brochure brochure-family-health-2026
+
+Version filter first (family-health 2022), top-5:
+  1. 0.579  family-health 2022 clause 3.2
+  2. 0.529  family-health 2022 clause 5.2
+  3. 0.522  family-health 2022 clause 1.1
+  4. 0.488  family-health 2022 clause 3.1
+  5. 0.486  family-health 2022 clause 3.3
+
+Twelve fixed questions (G001-G012), every setting:
+setting                          expected found wrong hits returned empty
+no filter, top-5                        11 of 12          46       60     0
+version filter, top-1                   12 of 12           0       12     0
+version filter, top-3                   12 of 12           0       36     0
+version filter, top-5                   12 of 12           0       60     0
+version filter, top-10                  12 of 12           0      120     0
+MMR, no filter, k=5                      5 of 12          40       60     0
+MMR, version filter, k=5                12 of 12           0       60     0
+filter, keep score >= 0.50              12 of 12           0       53     0
+filter, keep score >= 0.60              10 of 12           0       15     2
+no filter, keep score >= 0.60           10 of 12          52       68     1
+
+LangChain relevance scores for the waiting question, top-3: 0.861, 0.844, 0.844
+similarity_score_threshold at 0.5 returns 5 documents.
+The raw cosine scores were near 0.69 in chapter 6. Check which
+score a threshold cuts before trusting the setting name.

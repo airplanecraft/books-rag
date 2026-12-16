@@ -1,0 +1,8 @@
+Parse quality check: 5 versions against corpus/clauses.yaml
+version  pages  clauses  page+head  limit  wait  table  footnotes  leakage
+2022     13     22/22    22/22      yes    yes   yes    2          0
+2023     13     22/22    22/22      yes    yes   yes    2          0
+2024     13     22/22    22/22      yes    yes   yes    2          0
+2025     13     22/22    22/22      yes    yes   yes    2          0
+2026     13     22/22    22/22      yes    yes   yes    2          0
+All checks passed: 110 clauses, 5 tables, 10 footnotes, 0 leaked lines.

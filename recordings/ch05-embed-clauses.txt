@@ -1,0 +1,11 @@
+Model: qwen3-embedding:0.6b (Ollama, on this machine, no API key)
+Chunks embedded: 132 (128 clauses + 4 supporting documents)
+Dimension: 1024 numbers per chunk
+First chunk: family-health/2022/1.1
+  first five numbers: [-0.0367, 0.0086, -0.0002, -0.0197, 0.0384, ...]
+  vector length: 1.0000
+Cache written: ch05/embeddings.json (1,357,509 bytes)
+Raw storage as float32: 132 x 1024 x 4 bytes
+  = 540,672 bytes for this corpus
+  = 409.6 MB for 100,000 chunks
+Chapter 6 loads the cache. It does not need the model.

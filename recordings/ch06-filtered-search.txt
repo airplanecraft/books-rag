@@ -1,0 +1,46 @@
+Question: How long is the waiting period before coverage starts?
+Asked for 10 results each time.
+
+1. No filter: similarity ranks all versions together
+   1. 0.722  home-guard 2025 clause 3.2
+   2. 0.687  family-health 2024 clause 3.2
+   3. 0.687  family-health 2023 clause 3.2
+   4. 0.686  family-health 2026 clause 3.2
+   5. 0.686  family-health 2025 clause 3.2
+   6. 0.682  family-health 2022 clause 3.2
+   7. 0.660  family-health 2026 clause 3.3
+   8. 0.660  family-health 2025 clause 3.3
+   9. 0.659  family-health 2024 clause 3.3
+  10. 0.659  family-health 2023 clause 3.3
+  wrong-version clause hits: 8 of 10; supporting hits not applying to 2024: 0
+
+2. Filter first: family-health, version 2024
+   1. 0.687  family-health 2024 clause 3.2
+   2. 0.659  family-health 2024 clause 3.3
+   3. 0.610  family-health 2024 clause 3.1
+   4. 0.570  family-health 2024 clause 9.1
+   5. 0.558  family-health 2024 clause 5.2
+   6. 0.512  family-health 2024 clause 7.2
+   7. 0.503  family-health 2024 clause 2.1
+   8. 0.487  family-health faq faq-family-health-web
+   9. 0.465  family-health 2024 clause 5.4
+  10. 0.462  family-health 2024 clause 7.3
+  wrong-version clause hits: 0 of 10; supporting hits not applying to 2024: 0
+
+3. Date filter: wording sold on 2024-06-01
+   1. 0.687  family-health 2024 clause 3.2
+   2. 0.659  family-health 2024 clause 3.3
+   3. 0.610  family-health 2024 clause 3.1
+   4. 0.570  family-health 2024 clause 9.1
+   5. 0.558  family-health 2024 clause 5.2
+   6. 0.512  family-health 2024 clause 7.2
+   7. 0.503  family-health 2024 clause 2.1
+   8. 0.465  family-health 2024 clause 5.4
+   9. 0.462  family-health 2024 clause 7.3
+  10. 0.424  family-health 2024 clause 1.1
+  wrong-version clause hits: 0 of 10; supporting hits not applying to 2024: 0
+
+A filter matching nothing (version 2032) returns 0 results.
+The pool stays empty. It is never widened to fill the list.
+
+Closed and reopened at the same path: 132 points, still there.

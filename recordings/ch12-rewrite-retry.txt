@@ -1,0 +1,52 @@
+Chat model: qwen3:4b (think false, temperature 0). Embedding: qwen3-embedding:0.6b.
+Retry limit: 2 rewrites, then refuse.
+
+Drill 1: a vague compare question, both versions named.
+Question: Tooth pain, who pays, on the 2024 or the 2025 Family Health policy?
+Route: compare. Path: parse_route -> retrieve -> grade_retrieval ->
+rewrite_query -> retrieve -> grade_retrieval -> generate -> verify_answer ->
+refuse
+Attempt 1: grade failed: version 2024 tops out at 0.528, below the 0.55
+threshold; version 2025 tops out at 0.528, below the 0.55 threshold
+  Rewrite: Dental treatment pain, who pays, on the 2024 or the 2025 Family
+Health policy?
+Attempt 2: grade passed
+Evidence pack:
+  E1 family-health 2024 clause 5.4 page 9 score 0.596
+  E2 family-health 2024 clause 3.2 page 5 score 0.503
+  E3 family-health 2024 clause 5.1 page 8 score 0.493
+  E4 family-health 2025 clause 5.4 page 9 score 0.596
+  E5 family-health 2025 clause 3.2 page 5 score 0.500
+  E6 family-health 2025 clause 5.1 page 8 score 0.493
+Ending: refused, because the draft failed the citation check.
+  check failed: number 30 does not appear in any cited clause
+  check failed: number 60 does not appear in any cited clause
+  Handover: question, family-health 2024 and 2025, pack E1, E2, E3, E4, E5, E6, to a person.
+
+Drill 2: chapter 8's dog question, version named.
+Question: My 2024 Family Health policy. Does it cover my dog's vet bills?
+Route: combine. Path: parse_route -> retrieve -> grade_retrieval ->
+rewrite_query -> retrieve -> grade_retrieval -> rewrite_query -> retrieve ->
+grade_retrieval -> refuse
+Sub-questions:
+  - Does the 2024 Family Health policy cover pet-related veterinary expenses?
+  - What specific details about the 2024 Family Health policy relate to pet coverage?
+  - Are there any exclusions in the 2024 Family Health policy that might affect pet veterinary expenses?
+Attempt 1: grade failed: the closest clause scored 0.436, below the 0.55
+threshold for evidence
+  Rewrite: Does your 2024 Family Health policy cover the veterinary treatment
+expenses for your dog?
+Attempt 2: grade failed: the closest clause scored 0.471, below the 0.55
+threshold for evidence
+  Rewrite: Under the 2024 Family Health policy, does it cover the veterinary
+treatment expenses for my dog?
+Attempt 3: grade failed: the closest clause scored 0.457, below the 0.55
+threshold for evidence
+Evidence pack:
+  E1 family-health 2024 clause 5.1 page 8 score 0.457
+  E2 family-health 2024 clause 5.4 page 9 score 0.438
+  E3 family-health 2024 clause 3.2 page 5 score 0.409
+  E4 family-health 2024 clause 6.1 page 10 score 0.407
+  E5 family-health 2024 clause 1.1 page 3 score 0.389
+Ending: refused, because retrieval still graded weak after 2 rewrite(s).
+  Handover: question, family-health 2024, pack E1, E2, E3, E4, E5, to a person.

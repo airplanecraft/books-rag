@@ -1,0 +1,14 @@
+Loaded workspace/family-health-2024.pdf: 13 pages, 185 raw extracted lines
+Removed page furniture: header 13, footer 13, contents entries 22
+Clause records: 22 (Clause 1.1 p.3 to Clause 9.2 p.13)
+Clause 3.2 (Waiting periods, p.5): Illness waiting period
+  body starts: We do not pay for treatment of an illness that first shows sym...
+  waiting period in body: True
+Clause 4.1 (Benefits, p.6): Annual limit
+  table rows kept as cells: 5 (flat table lines removed from body: 5)
+    Annual limit | USD 300,000
+    Inpatient room and board, per day | USD 300
+    Annual deductible | USD 500
+    Outpatient sub-limit | USD 8,000
+Footnotes kept apart from clause bodies: 2
+Header or footer text left in clause bodies: 0

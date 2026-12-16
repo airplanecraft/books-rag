@@ -1,0 +1,16 @@
+Question: How long is the illness waiting period on my 2023 policy?
+
+Without a product and version filter:
+  score 6  §3.2 · 2025 · p.5
+  score 6  §3.2 · 2023 · p.5
+  Answer: The illness waiting period is 30 days [§3.2 · 2025 · p.5].
+  -> Fluent, cited, and wrong: that is the 2025 clause.
+
+With product and version filter (family-health, 2023):
+  score 6  §3.2 · 2023 · p.5
+  Answer: The illness waiting period is 60 days [§3.2 · 2023 · p.5].
+  -> Same similarity, right version, right number.
+
+With a mistyped version (family-health, 2032):
+  Answer: I cannot answer: no clause matches the requested product and version.
+  -> An empty pool refuses. It does not crash or guess.

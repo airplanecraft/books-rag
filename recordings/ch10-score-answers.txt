@@ -1,0 +1,27 @@
+Answer-layer scorecard (36 gold questions, chapter 8 system):
+
+  citation support (per citation)              23 of 24  0.958
+  answers fully supported                      22 of 23  0.957
+  number precision (claimed are expected)      12 of 12  1.000
+  number coverage (expected are claimed)       12 of 20  0.600
+  version declaration correct                  14 of 23  0.609
+  answered when answerable                     14 of 24  0.583
+  refused when unanswerable (stage two)         5 of 6   0.833
+  asked when version unknown                    6 of 6   1.000
+
+Regression gate against the saved baseline (ch10/baseline.json):
+  PASS  citation support (per citation): 0.958 against baseline 0.958
+  PASS  number precision (claimed are expected): 1.000 against baseline 1.000
+  PASS  version declaration correct: 0.609 against baseline 0.609
+  PASS  refused when unanswerable (stage two): 0.833 against baseline 0.833
+  PASS  asked when version unknown: 1.000 against baseline 1.000
+Gate: PASS. No gated measure went backwards.
+
+Drill only: the same gate with the citation baseline raised by 0.100,
+so you can see a failing line before a real change causes one:
+  FAIL  citation support (per citation): 0.958 against baseline 1.000
+  PASS  number precision (claimed are expected): 1.000 against baseline 1.000
+  PASS  version declaration correct: 0.609 against baseline 0.609
+  PASS  refused when unanswerable (stage two): 0.833 against baseline 0.833
+  PASS  asked when version unknown: 1.000 against baseline 1.000
+Gate: FAIL. Undo the change, or record the trade-off.

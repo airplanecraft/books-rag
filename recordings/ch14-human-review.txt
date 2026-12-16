@@ -1,0 +1,44 @@
+The typed question carries an invented name, policy
+number, and email address. It is never printed or
+stored as typed; intake redacts it first.
+
+Process 1: start, then exit at the pause
+thread case-approve: paused at human_review
+  question: I am [name], policy [policy number], email [email] My 2024
+    Family Health policy. I was treated on day 45. Will my claim be paid?
+  pack: ['family-health 2024 clause 3.2 page 5']
+  draft: Clause 3.2 (2024, page 5): the illness waiting period is 60 days.
+  ask: Approve issuing these clause facts, or refuse? The claim decision is
+    not the system's to make.
+  this process exits; the run waits in the checkpoint
+
+Process 2: resume with approval
+thread case-approve: new process reads paused state
+  next node: ['human_review']; version 2024
+  human decision: {'decision': 'approve', 'note': 'Facts may be issued.'}
+  ending: answered: Clause 3.2 (2024, page 5): the illness waiting period is
+    60 days. Whether this claim is paid stays with the claims team.
+
+Process 3: start a second case
+thread case-refuse: paused at human_review
+  question: I am [name], policy [policy number], email [email] My 2024
+    Family Health policy. I was treated on day 45. Will my claim be paid?
+  pack: ['family-health 2024 clause 3.2 page 5']
+  draft: Clause 3.2 (2024, page 5): the illness waiting period is 60 days.
+  ask: Approve issuing these clause facts, or refuse? The claim decision is
+    not the system's to make.
+  this process exits; the run waits in the checkpoint
+
+Process 4: resume with refusal
+thread case-refuse: new process reads paused state
+  next node: ['human_review']; version 2024
+  human decision: {'decision': 'refuse', 'note': 'Needs claim facts first.'}
+  ending: refused: no conclusion issued; question, pack, and draft handed to
+    a person.
+
+Inspect the checkpoint file itself
+checkpoint file: workspace/ch14-checkpoints.sqlite, 49152 bytes
+  tables: checkpoints, writes
+  checkpoint rows: case-approve 5, case-refuse 5
+  personal details in the file bytes: Drill Person x0, FH-0000-1234 x0, drill@example.com x0
+  after deleting both threads: 0 rows left

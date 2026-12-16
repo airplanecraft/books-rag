@@ -21,3 +21,6 @@ models/
 .DS_Store
 .idea/
 .vscode/
+
+# Generated example PDFs (chapter 3 regenerates them)
+workspace/

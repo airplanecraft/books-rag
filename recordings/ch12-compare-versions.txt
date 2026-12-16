@@ -1,0 +1,74 @@
+Chat model: qwen3:4b (think false, temperature 0). Embedding: qwen3-embedding:0.6b.
+Product given as context: family-health.
+
+Compare (gold G037):
+Question: We renewed from the 2024 wording to 2025. What changed about the
+illness waiting period?
+Route: compare. Path: parse_route -> retrieve -> grade_retrieval -> generate ->
+verify_answer
+Attempt 1: grade passed
+Evidence pack:
+  E1 family-health 2024 clause 3.2 page 5 score 0.646
+  E2 family-health 2024 clause 3.3 page 5 score 0.574
+  E3 family-health 2024 clause 5.2 page 8 score 0.494
+  E4 family-health 2025 clause 3.2 page 5 score 0.644
+  E5 family-health 2025 clause 3.3 page 5 score 0.579
+  E6 family-health 2025 clause 5.2 page 8 score 0.494
+Ending: answered. Citation check passed.
+Answer: The illness waiting period in 2024 was 60 days, while in 2025 it is 30
+days. Additionally, the specified conditions waiting period changed from 180
+days to 120 days.
+Citations: family-health 2024 clause 3.2 page 5; family-health 2025 clause 3.2
+page 5; family-health 2024 clause 3.3 page 5; family-health 2025 clause 3.3 page
+5
+Difference table (built from the cited clauses):
+  2024 clause 3.2 page 5:
+    We do not pay for treatment of an illness that first shows symptoms, is
+    first diagnosed, or is first treated during the first 60 days after the
+    policy start date.
+  2025 clause 3.2 page 5:
+    We do not pay for treatment of an illness that first shows symptoms, is
+    first diagnosed, or is first treated during the first 30 days after the
+    policy start date.
+  2024 clause 3.3 page 5:
+    For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do
+    not pay for treatment during the first 180 days after the policy start date,
+    even if the illness waiting period in Clause 3.2 has already ended.
+  2025 clause 3.3 page 5:
+    For cataracts, hernia, haemorrhoids, tonsillitis and benign tumours, we do
+    not pay for treatment during the first 120 days after the policy start date,
+    even if the illness waiting period in Clause 3.2 has already ended.
+Next step: Check if there are any other changes in the policy.
+
+Combine (gold G048):
+Question: My 2025 outpatient bill is large. Walk me through deductible, co-
+payment and the outpatient cap together.
+Route: combine. Path: parse_route -> retrieve -> grade_retrieval -> generate ->
+verify_answer
+Sub-questions:
+  - What is the deductible for 2025 under my insurance policy?
+  - What is the co-payment amount for 2025 under my insurance policy?
+  - What is the outpatient cap for 2025 under my insurance policy?
+Attempt 1: grade passed
+Evidence pack:
+  E1 family-health 2025 clause 4.3 page 7 score 0.681
+  E2 family-health 2025 clause 5.4 page 9 score 0.461
+  E3 family-health 2025 clause 4.4 page 7 score 0.451
+  E4 family-health 2025 clause 4.1 page 6 score 0.445
+Ending: answered. Citation check passed.
+Answer: In the 2025 policy, the deductible is USD 500 per insured person per
+policy year (Clause 4.3). After the deductible is met, eligible outpatient
+expenses are subject to a 10% co-payment (Clause 4.4). The maximum reimbursement
+for outpatient treatment in a policy year is USD 8,000 (Clause 4.4), which
+counts toward the annual limit of USD 300,000 (Clause 4.1).
+Citations: family-health 2025 clause 4.3 page 7; family-health 2025 clause 4.4
+page 7; family-health 2025 clause 4.1 page 6
+Next step: Is there anything else about the 2025 policy you'd like to know?
+
+Clarify (gold G061):
+Question: How long is the waiting period on my policy?
+Route: clarify. Path: parse_route -> clarify
+Ending: clarification. No retrieval, no model call.
+Which policy version applies to you? Name the year your policy was sold under,
+or the date you bought or renewed it. The answer differs by version, so
+answering now would mean guessing which contract you hold.

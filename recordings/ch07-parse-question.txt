@@ -1,0 +1,39 @@
+Ten questions, read two ways. Expected fields are fixed in the script;
+both readers are scored against them.
+
+Rules first (deterministic, no model):
+  explicit        -> 2024
+  seam-after      -> 2024
+  seam-before     -> 2023
+  month-dates     -> 2023
+  treatment-only  -> ask: which version, or when was the policy bought or renewed?
+  missing         -> ask: which version, or when was the policy bought or renewed?
+  planted-number  -> 2024
+  other-product   -> 2025
+  relative-date   -> ask: which version, or when was the policy bought or renewed?
+  year-only       -> 2022
+  score: 50 of 50 fields, 10 of 10 decisions
+
+Model second (qwen3-4b-spike, think off, temperature 0):
+  explicit        -> 2024   <-- differs
+      wrong fields: purchase_date=2024 (expected None)
+  seam-after      -> 2024   <-- differs
+      wrong fields: version=2024 (expected None)
+  seam-before     -> 2023   <-- differs
+      wrong fields: version=2023 (expected None)
+  month-dates     -> 2023   <-- differs
+      wrong fields: version=2023 (expected None)
+  treatment-only  -> ask: which version, or when was the policy bought or renewed?   <-- differs
+      wrong fields: treatment_date=None (expected 2024-05-10)
+  missing         -> ask: which version, or when was the policy bought or renewed?
+  planted-number  -> 2024   <-- differs
+      wrong fields: purchase_date=2024 (expected None)
+  other-product   -> 2025   <-- differs
+      wrong fields: purchase_date=2025 (expected None)
+  relative-date   -> ask: which version, or when was the policy bought or renewed?
+  year-only       -> 2022   <-- differs
+      wrong fields: version=2022 (expected None); treatment_date=2022-02 (expected None)
+  score: 41 of 50 fields, 10 of 10 decisions
+
+Missing version or dates asks back. It never defaults to the newest
+version, and never trusts a planted number.

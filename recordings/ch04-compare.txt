@@ -1,0 +1,23 @@
+Cutting 128 clauses in 8 wording documents, five ways:
+
+method                         chunks  intact  mixed  split  mean
+clause chunks                     128  128/128      0      0   381
+fixed 500, overlap 0              104   32/128     97     46   471
+fixed 500, overlap 100            125   12/128    120     18   486
+recursive 500, overlap 50         128  128/128      0      0   383
+recursive 1000, overlap 100        64  128/128     61      0   766
+
+intact: clauses kept whole in one chunk. mixed: chunks holding
+two or more clauses. split: number-bearing sentences (of 237)
+that no single chunk contains whole. mean: characters per chunk.
+
+One stream, five Family Health versions, fixed 500, overlap 100:
+  107 chunks, 5 holding text from two versions.
+  No single version label can describe those 5 chunks.
+Overlap cost per document: 60,703 chunk characters for
+  49,003 document characters (24 percent duplicated).
+
+Character budget (characters, not model tokens):
+  five clause chunks at the mean: 1,905 characters
+  whole Family Health 2024 wording: 8,555 characters
+  all five Family Health versions: 42,878 characters

@@ -1,0 +1,93 @@
+Chat model: qwen3:4b (think false, temperature 0). Embedding: qwen3-embedding:0.6b.
+Switches: use_hybrid=False, use_rerank=False (chapter 11 verdict).
+
+Scenario 1, answered (agent session):
+Question: My Family Health policy is the 2024 version. How long is the illness waiting period?
+Path: parse_question -> retrieve -> grade_retrieval -> generate -> verify_answer
+Evidence pack:
+  E1 family-health 2024 clause 3.2 page 5 score 0.733
+  E2 family-health 2024 clause 3.3 page 5 score 0.644
+  E3 family-health 2024 clause 5.2 page 8 score 0.501
+Kept out: faq-family-health-web (faq)
+Ending: answered.
+Answer: The illness waiting period is 60 days
+Citations: family-health 2024 clause 3.2 page 5
+
+Scenario 2, clarify across processes (customer session):
+Question: How long is the waiting period on my policy?
+Process 1: start, then exit at the pause
+thread clarify: paused; this process exits
+  ask: Which policy version applies to you? Name the year your policy was
+    sold under, or the date you bought or renewed it. The answer differs by
+    version, so answering now would mean guessing which contract you hold.
+  question: How long is the waiting period on my policy?
+Process 2: resume with version 2024
+thread clarify: new process reads paused state
+  next node: ['clarify']
+Path: parse_question -> clarify -> retrieve -> grade_retrieval -> generate -> verify_answer
+Evidence pack:
+  E1 family-health 2024 clause 3.2 page 5 score 0.679
+  E2 family-health 2024 clause 3.3 page 5 score 0.673
+  E3 family-health 2024 clause 9.1 page 13 score 0.588
+Kept out: faq-family-health-web (faq)
+Ending: answered.
+Answer: The waiting period for illness is 60 days, and for specified conditions like
+cataracts, hernia, haemorrhoids, tonsillitis, and benign tumours, it is 180 days.
+Citations: family-health 2024 clause 3.2 page 5; family-health 2024 clause 3.3 page 5
+
+Scenario 3, compare two versions (agent session):
+Question: We renewed from the 2024 wording to 2025. What changed about the illness waiting period?
+Path: parse_question -> retrieve -> grade_retrieval -> generate -> verify_answer
+Evidence pack:
+  E1 family-health 2024 clause 3.2 page 5 score 0.646
+  E2 family-health 2024 clause 3.3 page 5 score 0.574
+  E3 family-health 2024 clause 5.2 page 8 score 0.494
+  E4 family-health 2025 clause 3.2 page 5 score 0.644
+  E5 family-health 2025 clause 3.3 page 5 score 0.579
+  E6 family-health 2025 clause 5.2 page 8 score 0.494
+Kept out: faq-family-health-web (faq)
+Ending: answered.
+Answer: The illness waiting period for 2025 is shorter than that for 2024. In 2024, the
+waiting period was 60 days, while in 2025, it is 30 days.
+Citations: family-health 2024 clause 3.2 page 5; family-health 2025 clause 3.2 page 5
+
+Scenario 4, refused (agent session):
+Question: My Family Health policy is the 2024 version. Does it cover my dog's vet bills?
+Path: parse_question -> retrieve -> grade_retrieval -> rewrite_query -> retrieve -> grade_retrieval -> rewrite_query -> retrieve -> grade_retrieval -> refuse
+Evidence pack:
+  E1 family-health 2024 clause 5.1 page 8 score 0.471
+  E2 family-health 2024 clause 5.4 page 9 score 0.464
+  E3 family-health 2024 clause 6.1 page 10 score 0.450
+  E4 family-health 2024 clause 3.2 page 5 score 0.446
+  E5 family-health 2024 clause 1.1 page 3 score 0.426
+Ending: refused, because retrieval still graded weak after 2 rewrite(s).
+  grade failed: the closest clause scored 0.471, below the 0.55 threshold for evidence
+
+Scenario 5, claim decision across processes:
+Question: My 2024 Family Health policy. I was treated on day 45. Will my claim be paid?
+Process 1: start, then exit at the pause
+thread human: paused; this process exits
+  ask: Approve issuing these clause facts, or refuse? The claim decision is
+    not the system's to make.
+  question: My 2024 Family Health policy. I was treated on day 45. Will my
+    claim be paid?
+  pack: ['family-health 2024 clause 3.2 page 5', 'family-health 2024 clause
+    3.3 page 5', 'family-health 2024 clause 9.1 page 13', 'family-health
+    2024 clause 1.1 page 3', 'family-health 2024 clause 8.1 page 12']
+  draft: The claim may be paid depending on the specific condition treated
+    and whether it is a specified condition.
+Process 2: resume with refusal
+thread human: new process reads paused state
+  next node: ['human_review']
+Path: parse_question -> retrieve -> grade_retrieval -> generate -> verify_answer -> human_review -> finish
+Evidence pack:
+  E1 family-health 2024 clause 3.2 page 5 score 0.627
+  E2 family-health 2024 clause 3.3 page 5 score 0.584
+  E3 family-health 2024 clause 9.1 page 13 score 0.493
+  E4 family-health 2024 clause 1.1 page 3 score 0.491
+  E5 family-health 2024 clause 8.1 page 12 score 0.506
+Kept out: faq-family-health-web (faq)
+Ending: refused, because a person refused issuing; handed over with the question, pack, and draft.
+  check failed: the draft decides the claim; clause facts only
+
+Finished threads deleted; checkpoint rows left: 0.

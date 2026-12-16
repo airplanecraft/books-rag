@@ -1,0 +1,45 @@
+Chat model: qwen3:4b (think false, temperature 0). Embedding: qwen3-embedding:0.6b.
+
+Retrieval layer: all 50 scored gold questions, cached
+vectors, agent permission plus version test. Chapter 9's
+filtered column beside it.
+
+measure                           assembled      chapter 9
+recall@5 (strict)                     47/50          47/50
+recall@10 (strict)                    47/50          47/50
+clause recall@5                       54/57          54/57
+MRR (top-10)                          0.905          0.905
+version accuracy (top-5)            207/207        207/207
+supporting docs in top-5         43 entries     43 entries
+
+Diagnostics: compare both clauses found 10/10, sides 20/20; clarify questions naming no version 6/6, routed to clarify by rule.
+
+Answer layer: chapter 10's 36-question subset through
+the assembled graph, switches off. Compare and multi-hop
+are chapter 12's scorecard, not re-run here.
+
+measure                                     assembled  chapter 10
+citation support (per citation)            23/23            23/24
+answers fully supported                    23/24            22/23
+number precision                           14/19            12/12
+number coverage                            14/21            12/20
+version declaration correct                24/24            14/23
+answered when answerable                   20/24            14/24
+refused when unanswerable (stage two)      6/6               5/6
+asked when version unknown                 6/6               6/6
+Drafts scored: 24. Version repairs logged: 0.
+
+Regression gate against chapter 10's baseline:
+  PASS  citation_support: 1.000 against baseline 0.958
+  FAIL  number_precision: 0.737 against baseline 1.000
+  PASS  version_declaration: 1.000 against baseline 0.609
+  PASS  refusal_stage_two: 1.000 against baseline 0.833
+  PASS  clarification: 1.000 against baseline 1.000
+Gate: FAIL. Undo the change, or record the trade-off.
+
+Failure regression: chapter 10's saved drafts replayed
+through repair, check, and claim gate.
+Drafts replayed: 25. Version-field shape faults: 10.
+Repairs applied and logged: 10. Refused drafts passing after repair: 10.
+Previously passing drafts still passing: 15 of 15.
+Repaired but claim-decision shaped, routed to a person, never issued: G058.

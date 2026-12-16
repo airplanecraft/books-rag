@@ -1,0 +1,78 @@
+{
+ "judge_model": "qwen3:4b",
+ "sample_rule": "every third drafted answer",
+ "judged": [
+  {
+   "id": "G001",
+   "judge": {
+    "supported": true,
+    "reason": "The answer 'Yes, you were covered yet' is supported by Clause 3.2, which states that the illness waiting period applies for the first 90 days after..."
+   },
+   "machine_supported": true,
+   "agree": true
+  },
+  {
+   "id": "G004",
+   "judge": {
+    "supported": true,
+    "reason": "The answer correctly states that there is no waiting period for accidents, which is directly supported by Clause 3.1 of the 2024 policy text."
+   },
+   "machine_supported": true,
+   "agree": true
+  },
+  {
+   "id": "G007",
+   "judge": {
+    "supported": true,
+    "reason": "The answer correctly states that the maximum amount the 2024 Family Health policy can pay in total in one year is USD 300,000, which is directly..."
+   },
+   "machine_supported": false,
+   "agree": false
+  },
+  {
+   "id": "G020",
+   "judge": {
+    "supported": true,
+    "reason": "The answer correctly states the exact annual limit figure of USD 500,000 as specified in Clause 4.1 of the 2026 Family Health policy."
+   },
+   "machine_supported": false,
+   "agree": false
+  },
+  {
+   "id": "G023",
+   "judge": {
+    "supported": true,
+    "reason": "The answer '24 months' is directly supported by the clause text, which states 'We do not pay for treatment of a pre-existing condition during the..."
+   },
+   "machine_supported": false,
+   "agree": false
+  },
+  {
+   "id": "G030",
+   "judge": {
+    "supported": false,
+    "reason": "The answer claims that the user can claim for asthma treatment in month eight, but Clause 5.2 explicitly states that pre-existing conditions are not..."
+   },
+   "machine_supported": true,
+   "agree": false
+  },
+  {
+   "id": "G034",
+   "judge": {
+    "supported": true,
+    "reason": "The answer correctly states that dental implants are not covered under the 2026 policy with basic dental included, as explicitly stated in Clause 5.4..."
+   },
+   "machine_supported": true,
+   "agree": true
+  },
+  {
+   "id": "G069",
+   "judge": {
+    "supported": true,
+    "reason": "The answer correctly states that dental treatment is not covered under the policy, which is explicitly stated in Clause 5.4 of the 2023 policy."
+   },
+   "machine_supported": true,
+   "agree": true
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+Harder-questions scorecard (24 gold questions, saved runs):
+
+  compare routed to compare                  10 of 10  1.000
+  compare both sides in pack                 10 of 10  1.000
+  compare expected clause each side          10 of 10  1.000
+  compare answered, check passed              8 of 10  0.800
+  compare citations cover both versions       8 of 10  0.800
+  multi-hop routed to combine                 8 of 8   1.000
+  multi-hop expected clauses in pack          6 of 8   0.750
+  multi-hop answered, check passed            5 of 8   0.625
+  multi-hop citations cover expected          4 of 8   0.500
+  clarify routed to clarification             6 of 6   1.000
+  clarify no retrieval run                    6 of 6   1.000
+  clarify no numeric conclusion               6 of 6   1.000
+  citations supported (per citation)         26 of 28  0.929
+  number precision                           25 of 32  0.781
+  number coverage                            25 of 27  0.926
+  first grade failed                          3 of 18  0.167
+  rewrites attempted                          5 of 18  0.278
+  recovered after a rewrite                   1 of 3   0.333
+  refused at the retry limit                  2 of 18  0.111

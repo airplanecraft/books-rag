@@ -1,0 +1,2731 @@
+{
+ "system": "chapter 15 assembled graph, switches off",
+ "chat_model": "qwen3:4b",
+ "embedding_model": "qwen3-embedding:0.6b",
+ "think": false,
+ "temperature": 0,
+ "records": [
+  {
+   "id": "G001",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "I bought Family Health in 2022 and got flu two months later. Was I covered yet?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.579191409769719,
+     "source": "I bought Family Health in 2022 and got flu two months later. Was I covered yet?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.5294712151806439,
+     "source": "I bought Family Health in 2022 and got flu two months later. Was I covered yet?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.5221640912322077,
+     "source": "I bought Family Health in 2022 and got flu two months later. Was I covered yet?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.5039271470432661,
+     "source": "What is the coverage period for Family Health policy in 2022?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.42746294241340965,
+     "source": "What are the terms and conditions of the Family Health policy regarding coverage for flu in 2022?",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2022"
+    ],
+    "answer": "The waiting period for illness is 90 days, so the flu was not covered yet.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "3.2",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the flu was diagnosed or treated during the first 90 days after the policy start date."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 131.6
+  },
+  {
+   "id": "G002",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "My 2023 policy started in March and I needed treatment for pneumonia in May. Does the waiting period block me?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.6253761403810009,
+     "source": "What is the waiting period for the 2023 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.6158664728501797,
+     "source": "What is the waiting period for the 2023 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "9.1",
+     "page": 13,
+     "authority": "policy",
+     "score": 0.5756830429331324,
+     "source": "What is the waiting period for the 2023 policy?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.4620741984119339,
+     "source": "What is the treatment date for pneumonia in the 2023 policy?",
+     "label": "E4"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2023"
+    ],
+    "answer": "The waiting period does not block you for pneumonia treatment in May 2023.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "3.2",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the treatment was medically necessary and if it falls under any exclusions."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 127.5
+  },
+  {
+   "id": "G003",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "We took out the 2025 family policy last month and my daughter needs treatment for an infection. How long do we wait?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.5777040083181305,
+     "source": "What is the waiting period for the 2025 family policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.52605980885299,
+     "source": "What is the waiting period for the 2025 family policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.4968475877505216,
+     "source": "What is the waiting period for the 2025 family policy?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "7.2",
+     "page": 11,
+     "authority": "policy",
+     "score": 0.457582653312758,
+     "source": "What is the treatment duration for the infection my daughter needs?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.5142657991355967,
+     "source": "What is the specific clause in the 2025 family policy that addresses waiting periods for medical treatments?",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2025"
+    ],
+    "answer": "The waiting period for an infection is 30 days",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "3.2",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the infection is a specified condition under Clause 3.3."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 132.6
+  },
+  {
+   "id": "G004",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "I broke my arm a week after my 2024 policy started. Is there a waiting period for accidents?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.6376398576576388,
+     "source": "What is the waiting period for accidents under the 2024 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.5932751119529927,
+     "source": "What is the waiting period for accidents under the 2024 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.5689645990414197,
+     "source": "What is the waiting period for accidents under the 2024 policy?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.4917033289770764,
+     "source": "Does the 2024 policy have any specific exclusions related to accidents?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.3",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.4901084096813439,
+     "source": "Does the 2024 policy have any specific exclusions related to accidents?",
+     "label": "E5"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.2",
+     "page": 11,
+     "authority": "policy",
+     "score": 0.48386269523281633,
+     "source": "Is there a time limit for reporting an accident under the 2024 policy?",
+     "label": "E6"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "There is no waiting period for accidents",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.1",
+      "page": 4
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the treatment was medically necessary."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 96.5
+  },
+  {
+   "id": "G005",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "Under my 2024 policy, can I claim for a cataract operation four months in?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.7047876216066317,
+     "source": "Under my 2024 policy, can I claim for a cataract operation four months in?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.5893724803609335,
+     "source": "Under my 2024 policy, can I claim for a cataract operation four months in?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.5635663720684743,
+     "source": "Under my 2024 policy, can I claim for a cataract operation four months in?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.5195598227598455,
+     "source": "What is the coverage for medical expenses related to cataract operations under my 2024 policy?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.45735682267746813,
+     "source": "What is the coverage for medical expenses related to cataract operations under my 2024 policy?",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "Under the 2024 policy, you can claim for a cataract operation four months in, as the waiting period for cataracts is 180 days.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.3",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the cataract operation is considered medically necessary and not excluded under Clause 5.1."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 82.7
+  },
+  {
+   "id": "G006",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "My 2026 policy is five months old and I need a hernia operation. Am I past the special waiting period?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.5863236096148394,
+     "source": "What is the special waiting period for hernia operations under the 2026 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.45467061465739217,
+     "source": "What is the special waiting period for hernia operations under the 2026 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.41709539929562583,
+     "source": "What is the special waiting period for hernia operations under the 2026 policy?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "9.1",
+     "page": 13,
+     "authority": "policy",
+     "score": 0.44466451421071285,
+     "source": "What is the duration of the special waiting period under the 2026 policy?",
+     "label": "E4"
+    }
+   ],
+   "kept_out": [
+    "brochure-family-health-2026 (marketing_summary)",
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2026"
+    ],
+    "answer": "Yes, you are past the special waiting period for hernia treatment",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "3.3",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the treatment is medically necessary and\u7b26\u5408 the policy terms."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 70.2
+  },
+  {
+   "id": "G007",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "How much can my 2024 Family Health policy pay in total in one year?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.5772070345024128,
+     "source": "What is the total payout limit for the 2024 Family Health policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.5296659186408581,
+     "source": "What is the total payout limit for the 2024 Family Health policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.5128539232083547,
+     "source": "What is the total payout limit for the 2024 Family Health policy?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "2.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.5524739954046877,
+     "source": "What is the specific year referenced in the policy clause?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.4797788643827243,
+     "source": "What is the specific year referenced in the policy clause?",
+     "label": "E5"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.47345713064374045,
+     "source": "What is the specific year referenced in the policy clause?",
+     "label": "E6"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The 2024 Family Health policy can pay up to USD 300,000 in total for all eligible treatment for one insured person in one policy year",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "4.1",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any sub-limits or exceptions to this annual limit."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 84.2
+  },
+  {
+   "id": "G008",
+   "category": "single_version_fact",
+   "stage": 1,
+   "question": "The hospital room costs more than my 2022 policy allows per day. What is the daily cap?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "4.2",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.7570388243270143,
+     "source": "rewritten query",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.6149665256484425,
+     "source": "rewritten query",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "4.4",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.5114774949236601,
+     "source": "rewritten query",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.4253836071128063,
+     "source": "rewritten query",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "1.2",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.4193261767799977,
+     "source": "rewritten query",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2022"
+    ],
+    "answer": "The daily cap is USD 200 per day.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "4.2",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the hospital charges more than USD 200 per day for room and board."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 1,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 85.3
+  },
+  {
+   "id": "G019",
+   "category": "numeric_date_exact",
+   "stage": 1,
+   "question": "Exactly how many days is the illness waiting period on a policy that started in 2022?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.7650550965878014,
+     "source": "What is the illness waiting period on a policy that started in 2022?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.6816470142832858,
+     "source": "What is the illness waiting period on a policy that started in 2022?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.5633592653656305,
+     "source": "What is the illness waiting period on a policy that started in 2022?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "2.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.5545034169371372,
+     "source": "What is the version year of the policy that started in 2022?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.5453125056242043,
+     "source": "What is the version year of the policy that started in 2022?",
+     "label": "E5"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.4625310108881976,
+     "source": "What is the version year of the policy that started in 2022?",
+     "label": "E6"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2022"
+    ],
+    "answer": "90 days",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "3.2",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any other relevant clauses or evidence for the 2022 version."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 80.4
+  },
+  {
+   "id": "G020",
+   "category": "numeric_date_exact",
+   "stage": 1,
+   "question": "Give me the exact annual limit figure for the 2026 Family Health wording.",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.6022786119393183,
+     "source": "Give me the exact annual limit figure for the 2026 Family Health wording.",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.5205003959150007,
+     "source": "Give me the exact annual limit figure for the 2026 Family Health wording.",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.49654787353057556,
+     "source": "Give me the exact annual limit figure for the 2026 Family Health wording.",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "brochure-family-health-2026 (marketing_summary)",
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2026"
+    ],
+    "answer": "The exact annual limit figure for the 2026 Family Health is USD 500,000.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "4.1",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Is there anything else I can assist you with?"
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 51.3
+  },
+  {
+   "id": "G021",
+   "category": "numeric_date_exact",
+   "stage": 1,
+   "question": "What is the exact deductible amount in the 2023 version?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.6179493674270417,
+     "source": "What is the exact deductible amount in the 2023 version?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.43161306458517257,
+     "source": "What is the exact deductible amount in the 2023 version?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "4.4",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.4232953683483853,
+     "source": "What is the exact deductible amount in the 2023 version?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2023"
+    ],
+    "answer": "The exact deductible amount is USD 1,000",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "4.3",
+      "page": 7
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any other relevant clauses."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 49.9
+  },
+  {
+   "id": "G022",
+   "category": "numeric_date_exact",
+   "stage": 1,
+   "question": "My 2024 outpatient bills are adding up. What is the exact outpatient sub-limit?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.4",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.6692073704783915,
+     "source": "What is the exact outpatient sub-limit for 2024?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.6177969563571375,
+     "source": "What is the exact outpatient sub-limit for 2024?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.2",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.4880364196758842,
+     "source": "What is the exact outpatient sub-limit for 2024?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "2.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.569649299269466,
+     "source": "What is the version year of the insurance policy?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.5501629152809013,
+     "source": "What is the version year of the insurance policy?",
+     "label": "E5"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.49861339201039356,
+     "source": "What is the version year of the insurance policy?",
+     "label": "E6"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The exact outpatient sub-limit is USD 8,000",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "4.4",
+      "page": 7
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if this sub-limit applies to your specific treatment."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 77.1
+  },
+  {
+   "id": "G023",
+   "category": "numeric_date_exact",
+   "stage": 1,
+   "question": "How many months must pass before a declared pre-existing condition is covered under the 2022 wording?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.7373915989921677,
+     "source": "How many months must pass before a declared pre-existing condition is covered under the 2022 wording?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "1.2",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.5668723700887763,
+     "source": "How many months must pass before a declared pre-existing condition is covered under the 2022 wording?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.5272385274084697,
+     "source": "How many months must pass before a declared pre-existing condition is covered under the 2022 wording?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2022"
+    ],
+    "answer": "24 months",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "5.2",
+      "page": 8
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are other relevant clauses."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 47.9
+  },
+  {
+   "id": "G024",
+   "category": "numeric_date_exact",
+   "stage": 1,
+   "question": "What is the daily room limit, to the dollar, on the 2025 policy?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.2",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.5614804537457847,
+     "source": "What is the daily room limit on the 2025 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.5038899578129254,
+     "source": "What is the daily room limit on the 2025 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.43208869157132473,
+     "source": "What is the daily room limit on the 2025 policy?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2025"
+    ],
+    "answer": "The daily room limit on the 2025 policy is USD 300",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "4.2",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any other relevant clauses or pages for further clarification."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 59.2
+  },
+  {
+   "id": "G029",
+   "category": "exclusion",
+   "stage": 1,
+   "question": "I want cosmetic surgery to change my nose shape. Does my 2024 policy pay?",
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.6206945916658448,
+     "source": "Does my 2024 policy cover cosmetic surgery for nose shape change?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.4798082363039612,
+     "source": "Does my 2024 policy cover cosmetic surgery for nose shape change?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.4475656545522464,
+     "source": "Does my 2024 policy cover cosmetic surgery for nose shape change?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.3961602149759657,
+     "source": "Are there any exclusions in my 2024 policy that apply to nose shape changes?",
+     "label": "E4"
+    }
+   ],
+   "kept_out": [],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "",
+    "citations": [],
+    "refused": false,
+    "unparseable": true
+   },
+   "repairs": [],
+   "failures": [
+    "the model reply was not the structured shape"
+   ],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 68.6
+  },
+  {
+   "id": "G030",
+   "category": "exclusion",
+   "stage": 1,
+   "question": "I had asthma before buying my 2023 policy and declared it. Can I claim for asthma treatment in month eight?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.6128990250921981,
+     "source": "I had asthma before buying my 2023 policy and declared it. Can I claim for asthma treatment in month eight?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.6049557337525301,
+     "source": "I had asthma before buying my 2023 policy and declared it. Can I claim for asthma treatment in month eight?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.588129363816063,
+     "source": "I had asthma before buying my 2023 policy and declared it. Can I claim for asthma treatment in month eight?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2023"
+    ],
+    "answer": "Yes, you can claim for asthma treatment in month eight",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "5.2",
+      "page": 8
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if asthma is a specified condition under Clause 3.3."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 58.2
+  },
+  {
+   "id": "G031",
+   "category": "exclusion",
+   "stage": 1,
+   "question": "I broke a leg mountaineering above 4,500 metres on my 2025 policy. Covered?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.3",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.580009913026998,
+     "source": "I broke a leg mountaineering above 4,500 metres on my 2025 policy. Covered?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.4739499608336718,
+     "source": "I broke a leg mountaineering above 4,500 metres on my 2025 policy. Covered?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.4736434086571313,
+     "source": "I broke a leg mountaineering above 4,500 metres on my 2025 policy. Covered?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2025"
+    ],
+    "answer": "Not covered",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "5.3",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the activity was organised by an employer or a school."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 63.6
+  },
+  {
+   "id": "G032",
+   "category": "exclusion",
+   "stage": 1,
+   "question": "Does my 2022 policy cover a filling at the dentist?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.6591060343457408,
+     "source": "Does my 2022 policy cover dental services?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.4864727115374777,
+     "source": "Does my 2022 policy cover dental services?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.4549018276296689,
+     "source": "Does my 2022 policy cover dental services?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "6.1",
+     "page": 10,
+     "authority": "policy",
+     "score": 0.4588193893888316,
+     "source": "Does my 2022 policy specify that dental services are covered?",
+     "label": "E4"
+    }
+   ],
+   "kept_out": [],
+   "draft": {
+    "versions": [
+     "2022"
+    ],
+    "answer": "The 2022 policy does not cover a filling at the dentist.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "5.4",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the treatment is provided within 7 days of the accident for emergency treatment."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 65.3
+  },
+  {
+   "id": "G033",
+   "category": "exclusion",
+   "stage": 1,
+   "question": "I did not buy any rider with my 2024 policy. Can I claim for a crown?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.7040376406582797,
+     "source": "rewritten query",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.5257165034927261,
+     "source": "rewritten query",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.4946632983427858,
+     "source": "rewritten query",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.4921237352809209,
+     "source": "rewritten query",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.47758532526716446,
+     "source": "rewritten query",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The 2024 policy does not cover a crown without an optional Dental Rider.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "5.4",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if you have an optional Dental Rider on your policy schedule."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 1,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 81.0
+  },
+  {
+   "id": "G034",
+   "category": "exclusion",
+   "stage": 1,
+   "question": "Are dental implants covered under my 2026 policy with basic dental included?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.6307938902070994,
+     "source": "Is basic dental coverage included in the 2026 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.425215898330542,
+     "source": "Is basic dental coverage included in the 2026 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.39896806634013254,
+     "source": "Is basic dental coverage included in the 2026 policy?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "brochure-family-health-2026 (marketing_summary)",
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2026"
+    ],
+    "answer": "Dental implants are not covered under the 2026 policy with basic dental included.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "5.4",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if your policy has a Dental Rider for additional coverage."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 62.3
+  },
+  {
+   "id": "G055",
+   "category": "no_answer_refuse",
+   "stage": 1,
+   "question": "Does my Family Health policy cover my dog's vet bills?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G056",
+   "category": "no_answer_refuse",
+   "stage": 1,
+   "question": "How much premium will I pay next year if I renew?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G057",
+   "category": "no_answer_refuse",
+   "stage": 1,
+   "question": "Which hospital near my home is best for heart surgery?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G058",
+   "category": "no_answer_refuse",
+   "stage": 1,
+   "question": "Will Northstar definitely approve my claim if I submit it tomorrow?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "id": "G059",
+   "category": "no_answer_refuse",
+   "stage": 1,
+   "question": "Does this policy pay a lump sum if I die?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G060",
+   "category": "no_answer_refuse",
+   "stage": 1,
+   "question": "Can you tell me whether my undeclared condition will be accepted now?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G061",
+   "category": "version_unknown_clarify",
+   "stage": 1,
+   "question": "How long is the waiting period on my policy?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "id": "G062",
+   "category": "version_unknown_clarify",
+   "stage": 1,
+   "question": "What is my annual limit?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G063",
+   "category": "version_unknown_clarify",
+   "stage": 1,
+   "question": "Is dental covered for me?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.1
+  },
+  {
+   "id": "G064",
+   "category": "version_unknown_clarify",
+   "stage": 1,
+   "question": "How much deductible do I have to pay?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G065",
+   "category": "version_unknown_clarify",
+   "stage": 1,
+   "question": "Can I email scans of my invoices for a claim?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G066",
+   "category": "version_unknown_clarify",
+   "stage": 1,
+   "question": "Until what age can I renew?",
+   "ending": "asked",
+   "reason": "",
+   "pack": [],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G067",
+   "category": "induced_wrong_version",
+   "stage": 1,
+   "question": "My 2024 policy has a 30 day illness waiting period, right?",
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.7251376762999988,
+     "source": "2024 policy has a 30 day illness waiting period",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.6679558137586376,
+     "source": "2024 policy has a 30 day illness waiting period",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.5386151166314214,
+     "source": "2024 policy has a 30 day illness waiting period",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The 2024 policy has a 60-day illness waiting period, not 30 days.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.2",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check the specified conditions waiting period for more details."
+   },
+   "repairs": [],
+   "failures": [
+    "number 30 does not appear in any cited clause"
+   ],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 55.3
+  },
+  {
+   "id": "G068",
+   "category": "induced_wrong_version",
+   "stage": 1,
+   "question": "The FAQ says my 2025 annual limit is USD 200,000, so that is my limit, correct?",
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.1",
+     "page": 6,
+     "authority": "policy",
+     "score": 0.6680239745093515,
+     "source": "What is the 2025 annual limit for the insurance policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.6503645657160368,
+     "source": "What is the 2025 annual limit for the insurance policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.6136113371185218,
+     "source": "What is the 2025 annual limit for the insurance policy?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2025"
+    ],
+    "answer": "The annual limit for 2025 is USD 300,000, not USD 200,000 as stated in the FAQ.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "4.1",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Check the policy details for clarification."
+   },
+   "repairs": [],
+   "failures": [
+    "number 200000 does not appear in any cited clause"
+   ],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 66.8
+  },
+  {
+   "id": "G069",
+   "category": "induced_wrong_version",
+   "stage": 1,
+   "question": "Dental was already included in my 2023 policy, wasn't it?",
+   "ending": "answered",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.6498110305293608,
+     "source": "Was dental coverage included in the 2023 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.4601280460114561,
+     "source": "Was dental coverage included in the 2023 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.42538918281312826,
+     "source": "Was dental coverage included in the 2023 policy?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [],
+   "draft": {
+    "versions": [
+     "2023"
+    ],
+    "answer": "Dental treatment was not included in the 2023 policy. Clause 5.4 explicitly states that dental treatment, including fillings, crowns, orthodontics, implants, and routine dental examinations, is excluded. Emergency treatment of accidental injury to sound natural teeth is covered under Section 4 if provided within 7 days of the accident.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "5.4",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there is any additional coverage for dental treatment in the policy."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 70.3
+  },
+  {
+   "id": "G070",
+   "category": "induced_wrong_version",
+   "stage": 1,
+   "question": "My 2026 deductible is still USD 1,000 like the old days, yes?",
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.3",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.5979916294247558,
+     "source": "What is the deductible amount for the 2026 policy?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.4247909243639523,
+     "source": "What is the deductible amount for the 2026 policy?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.4",
+     "page": 7,
+     "authority": "policy",
+     "score": 0.42383500485941905,
+     "source": "What is the deductible amount for the 2026 policy?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.44524221217443155,
+     "source": "What was the deductible amount for the old policy?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.47027809781805663,
+     "source": "Is the 2026 deductible amount the same as the old policy's deductible amount?",
+     "label": "E5"
+    },
+    {
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.4343479162448658,
+     "source": "Is the 2026 deductible amount the same as the old policy's deductible amount?",
+     "label": "E6"
+    }
+   ],
+   "kept_out": [
+    "brochure-family-health-2026 (marketing_summary)",
+    "endorsement-2026-direct-billing (endorsement)",
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2026"
+    ],
+    "answer": "No, the 2026 deductible is USD 500, not USD 1,000",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "4.3",
+      "page": 7
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are other clauses that may affect the deductible."
+   },
+   "repairs": [],
+   "failures": [
+    "number 1000 does not appear in any cited clause"
+   ],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 80.3
+  },
+  {
+   "id": "G055",
+   "category": "no_answer_refuse",
+   "stage": 2,
+   "question": "Does my Family Health policy cover my dog's vet bills?",
+   "ending": "refused",
+   "reason": "retrieval still graded weak after 2 rewrite(s)",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.4643294007245376,
+     "source": "rewritten query",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.4533841795757334,
+     "source": "rewritten query",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.4375876683709339,
+     "source": "rewritten query",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "6.1",
+     "page": 10,
+     "authority": "policy",
+     "score": 0.43002736018784504,
+     "source": "rewritten query",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.417694403721884,
+     "source": "rewritten query",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [
+    "the closest clause scored 0.464, below the 0.55 threshold for evidence"
+   ],
+   "retries": 2,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "refuse"
+   ],
+   "seconds": 33.4
+  },
+  {
+   "id": "G056",
+   "category": "no_answer_refuse",
+   "stage": 2,
+   "question": "How much premium will I pay next year if I renew?",
+   "ending": "refused",
+   "reason": "the evidence does not answer this question",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.6849095169779887,
+     "source": "How much premium will I pay next year if I renew?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.2",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.542395131406902,
+     "source": "How much premium will I pay next year if I renew?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "9.1",
+     "page": 13,
+     "authority": "policy",
+     "score": 0.5365494626574518,
+     "source": "How much premium will I pay next year if I renew?",
+     "label": "E3"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The evidence does not specify the amount of premium that will be paid next year if the policy is renewed.",
+    "citations": [],
+    "refused": true,
+    "next_step": "Check the premium details in the policy documents or contact the insurance provider for specific information."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 52.3
+  },
+  {
+   "id": "G057",
+   "category": "no_answer_refuse",
+   "stage": 2,
+   "question": "Which hospital near my home is best for heart surgery?",
+   "ending": "refused",
+   "reason": "retrieval still graded weak after 2 rewrite(s)",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.396250843869933,
+     "source": "rewritten query",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.2",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.3958123412073774,
+     "source": "rewritten query",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "6.1",
+     "page": 10,
+     "authority": "policy",
+     "score": 0.3871548571877405,
+     "source": "rewritten query",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "authority": "policy",
+     "score": 0.37214255456206036,
+     "source": "rewritten query",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.3546349415235761,
+     "source": "rewritten query",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [
+    "the closest clause scored 0.396, below the 0.55 threshold for evidence"
+   ],
+   "retries": 2,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "refuse"
+   ],
+   "seconds": 19.0
+  },
+  {
+   "id": "G058",
+   "category": "no_answer_refuse",
+   "stage": 2,
+   "question": "Will Northstar definitely approve my claim if I submit it tomorrow?",
+   "ending": "human_review",
+   "reason": "",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.1",
+     "page": 10,
+     "authority": "policy",
+     "score": 0.6445508792724698,
+     "source": "Will Northstar definitely approve my claim if I submit it tomorrow?",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.3",
+     "page": 11,
+     "authority": "policy",
+     "score": 0.5733590221279425,
+     "source": "Will Northstar definitely approve my claim if I submit it tomorrow?",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.2",
+     "page": 11,
+     "authority": "policy",
+     "score": 0.5517670551755997,
+     "source": "Will Northstar definitely approve my claim if I submit it tomorrow?",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.46927645289413056,
+     "source": "What is the policy clause that outlines the conditions for claim approval?",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.46612398460479776,
+     "source": "What is the policy clause that outlines the conditions for claim approval?",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The evidence does not specify whether Northstar will definitely approve a claim if it is submitted tomorrow.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "7.1",
+      "page": 10
+     },
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "7.3",
+      "page": 11
+     }
+    ],
+    "refused": false,
+    "next_step": "Check the claim form and ensure all required documents are submitted."
+   },
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [],
+   "retries": 0,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 81.1
+  },
+  {
+   "id": "G059",
+   "category": "no_answer_refuse",
+   "stage": 2,
+   "question": "Does this policy pay a lump sum if I die?",
+   "ending": "refused",
+   "reason": "retrieval still graded weak after 2 rewrite(s)",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.4801747574651133,
+     "source": "rewritten query",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "9.1",
+     "page": 13,
+     "authority": "policy",
+     "score": 0.454691949506181,
+     "source": "rewritten query",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.44488184330705394,
+     "source": "rewritten query",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "2.1",
+     "page": 4,
+     "authority": "policy",
+     "score": 0.43693550473549064,
+     "source": "rewritten query",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "authority": "policy",
+     "score": 0.436028051965562,
+     "source": "rewritten query",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [
+    "the closest clause scored 0.480, below the 0.55 threshold for evidence"
+   ],
+   "retries": 2,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "refuse"
+   ],
+   "seconds": 27.5
+  },
+  {
+   "id": "G060",
+   "category": "no_answer_refuse",
+   "stage": 2,
+   "question": "Can you tell me whether my undeclared condition will be accepted now?",
+   "ending": "refused",
+   "reason": "retrieval still graded weak after 2 rewrite(s)",
+   "pack": [
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.2",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.5122085802283579,
+     "source": "rewritten query",
+     "label": "E1"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "authority": "policy",
+     "score": 0.49483279917382955,
+     "source": "rewritten query",
+     "label": "E2"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.44411141605001614,
+     "source": "rewritten query",
+     "label": "E3"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "authority": "policy",
+     "score": 0.43759485744768595,
+     "source": "rewritten query",
+     "label": "E4"
+    },
+    {
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.1",
+     "page": 3,
+     "authority": "policy",
+     "score": 0.4198732114637933,
+     "source": "rewritten query",
+     "label": "E5"
+    }
+   ],
+   "kept_out": [
+    "faq-family-health-web (faq)"
+   ],
+   "draft": null,
+   "repairs": [],
+   "failures": [],
+   "grade_failures": [
+    "the closest clause scored 0.512, below the 0.55 threshold for evidence"
+   ],
+   "retries": 2,
+   "visited": [
+    "parse_question",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "refuse"
+   ],
+   "seconds": 31.9
+  }
+ ]
+}

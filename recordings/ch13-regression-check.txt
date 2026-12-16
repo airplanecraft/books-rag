@@ -1,0 +1,40 @@
+Gold regression for the 2026 update (chapter 9 measures,
+chapter 7 dense retriever, labels never inputs)
+Scored questions: 50 (41 old-version, 9 expect 2026)
+
+old, idx-2025          recall@5 39/41  MRR 0.935  version accuracy 177/177 (100%)
+old, idx-2026          recall@5 39/41  MRR 0.935  version accuracy 177/177 (100%)
+new, idx-2025          recall@5 0/9  MRR 0.000  version accuracy 0/0 (0%)
+new, idx-2026          recall@5 8/9  MRR 0.769  version accuracy 30/30 (100%)
+all 50, idx-2026       recall@5 47/50  MRR 0.905  version accuracy 207/207 (100%)
+
+Gate on idx-2026: PASS
+Live pointer: idx-2026
+
+Bad update drill (labelled): 2026 Clause 4.1 upserted with payload version 2025
+old, idx-2026-bad      recall@5 39/41  MRR 0.935  version accuracy 180/180 (100%)
+new, idx-2026-bad      recall@5 7/9  MRR 0.750  version accuracy 30/30 (100%)
+Gate on idx-2026-bad: FAIL
+  - duplicate key family-health/2025/4.1 x2
+  - old version accuracy moved
+  - a fixed probe cited the wrong clause
+Live pointer stays: idx-2026
+
+Simulated manual promotion of the bad candidate:
+  G068 (2025 annual limit) served from idx-2026-bad:
+    family-health 2025 4.1 p.6 (policy), text says USD 500,000
+Rollback: pointer -> idx-2026 (nothing deleted; bad version kept for inspection)
+  G068 served again: family-health 2025 4.1 p.6 (policy), text says USD 300,000
+
+Audit log (workspace/qdrant-ch13-regression/audit-log.jsonl):
+  seq 1 gate_result index=idx-2026 new_recall=8/9 old_recall=39/41 verdict=PASS
+  seq 2 promoted index=idx-2026 pointer_from=idx-2025
+  seq 3 gate_result failures=duplicate key family-health/2025/4.1 x2; old version
+      accuracy moved; a fixed probe cited the wrong clause index=idx-2026-bad
+      verdict=FAIL
+  seq 4 answer_served citations=family-health 2025 4.1 p.6 (policy); family-health
+      2025 4.1 p.6 (policy); family-health 2025 4.3 p.7 (policy); family-health
+      2025 8.2 p.12 (policy); family-health 2025 4.4 p.7 (policy)
+      index=idx-2026-bad question=G068
+  seq 5 rollback pointer_from=idx-2026-bad pointer_to=idx-2026 reason=gate failure
+      found after manual promotion

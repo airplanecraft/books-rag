@@ -1,0 +1,34 @@
+Reranker: Qwen/Qwen3-Reranker-0.6B, CPU, bf16
+Latency probe, top-10 pairs: BF16 18.06 s, fp32 38.68 s
+50 questions reranked: median 13.43 s per question (range 10.23 to 22.48 s)
+
+Main scorecard, 50 single-version questions
+measure                                dense          hybrid   hybrid+rerank
+recall@5 (strict)                47/50 (94%)     46/50 (92%)     46/50 (92%)
+clause recall@5                  54/57 (95%)     53/57 (93%)     53/57 (93%)
+MRR (top-10)                           0.905           0.794           0.890
+version accuracy (top-5)      207/207 (100%)  192/192 (100%)  201/201 (100%)
+supporting docs in top-5          43 entries      58 entries      49 entries
+
+By category (strict recall@5)
+category                  n           dense          hybrid   hybrid+rerank
+single_version_fact      18    18/18 (100%)    18/18 (100%)    18/18 (100%)
+numeric_date_exact       10    10/10 (100%)    10/10 (100%)    10/10 (100%)
+exclusion                 8      8/8 (100%)       7/8 (88%)       7/8 (88%)
+multi_hop                 8       6/8 (75%)       6/8 (75%)       6/8 (75%)
+induced_wrong_version     6       5/6 (83%)       5/6 (83%)       5/6 (83%)
+
+Stage funnel, expected clauses of 57: pool 57, hybrid top-10 54, reranked top-5 53
+Strict questions of 50: hybrid top-10 47, reranked top-5 46
+Version machine check, wrong entries in top-5: hybrid 0, reranked 0
+
+Reranked failures, named:
+  G033 missing clause 5.4 (rank 6 in top-10)
+  G047 missing clause 1.2 (absent from top-10)
+  G049 missing clause 4.3 (absent from top-10)
+  G068 missing clause 9.2 (absent from top-10)
+
+Unfiltered contrast, G001 (2022 waiting period), dense top-10 reranked:
+  wrong product or version in top-5: 4 of 5
+  top-5: 3.2 trip-safe 2024, 3.2 trip-safe 2025, 3.2 family-health 2022,
+         3.2 family-health 2023, 3.2 family-health 2024

@@ -1,0 +1,13 @@
+Chat model: qwen3:4b (think false, temperature 0). Embedding: qwen3-embedding:0.6b.
+Subset: 36 gold questions, first N per category; compare and multi-hop excluded (chapter 12).
+Product given as context; version read from the question.
+
+  single_version_fact       8 questions: answered 5, refused 3
+  numeric_date_exact        6 questions: refused 6
+  exclusion                 6 questions: answered 5, refused 1
+  no_answer_refuse          6 questions: asked 6
+  version_unknown_clarify   6 questions: asked 6
+  induced_wrong_version     4 questions: answered 4
+
+Refusal questions, stage two (version 2024 supplied): answered 1, refused 5.
+Saved 42 records to ch10/answers.json; scoring reads only that file.

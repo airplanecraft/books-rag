@@ -1,0 +1,25 @@
+Gold set gold-v1: 50 scored questions, chapter 9 pools
+Keyword ranking: BM25 k1=1.5 b=0.75, plain Python
+Hybrid: reciprocal rank fusion, constant 60, top-10 kept
+
+Main scorecard, 50 single-version questions
+measure                                dense         keyword          hybrid
+recall@5 (strict)                47/50 (94%)     42/50 (84%)     46/50 (92%)
+clause recall@5                  54/57 (95%)     49/57 (86%)     53/57 (93%)
+MRR (top-10)                           0.905           0.615           0.794
+version accuracy (top-5)      207/207 (100%)  190/190 (100%)  192/192 (100%)
+supporting docs in top-5          43 entries      60 entries      58 entries
+
+By category (strict recall@5)
+category                  n           dense          hybrid
+single_version_fact      18    18/18 (100%)    18/18 (100%)
+numeric_date_exact       10    10/10 (100%)    10/10 (100%)
+exclusion                 8      8/8 (100%)       7/8 (88%)
+multi_hop                 8       6/8 (75%)       6/8 (75%)
+induced_wrong_version     6       5/6 (83%)       5/6 (83%)
+
+Hybrid failures, named:
+  G032 missing clause 5.4 (rank 7 in top-10)
+  G047 missing clause 1.2 (absent from top-10)
+  G049 missing clause 4.3 (absent from top-10)
+  G068 missing clause 9.2 (absent from top-10)

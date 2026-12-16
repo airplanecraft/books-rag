@@ -1,0 +1,30 @@
+Clause chunks: 128 (one per clause, heading included)
+Supporting-document chunks: 4 (endorsements, brochure, FAQ)
+Clause chunk length: 300 to 428 characters, mean 381
+
+One chunk, whole, with its labels:
+  Clause 5.4 Dental treatment
+  Routine dental treatment is covered only if the optional Dental Rider is shown on the
+  policy schedule and the extra premium has been paid. Where the rider applies, eligible
+  dental treatment is reimbursed at 50 percent of reasonable charges, up to USD 1,000 in
+  each policy year, after a dental waiting period of 90 days. Orthodontics and implants
+  remain excluded.
+  metadata: product=family-health version=2024 clause_id=5.4
+            section=Exclusions heading='Dental treatment' doc_type=policy_wording
+            authority=policy status=superseded pages=9-9 source=family-health-2024.pdf
+
+The same clause with the size cap lowered to 240 characters:
+  part 1 of 3: 166 characters, parent_clause=family-health/2024/5.4
+    Clause 5.4 Dental treatment
+    Routine dental treatment is covered only if the optional Dental Rider is shown on
+    the policy schedule and the extra premium has been paid.
+  part 2 of 3: 208 characters, parent_clause=family-health/2024/5.4
+    Clause 5.4 Dental treatment
+    Where the rider applies, eligible dental treatment is reimbursed at 50 percent of
+    reasonable charges, up to USD 1,000 in each policy year, after a dental waiting
+    period of 90 days.
+  part 3 of 3: 70 characters, parent_clause=family-health/2024/5.4
+    Clause 5.4 Dental treatment
+    Orthodontics and implants remain excluded.
+A child can be retrieved on its own words. The parent
+link fetches the whole clause before anyone answers.

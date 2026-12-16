@@ -1,0 +1,29 @@
+Judge: qwen3:4b (think false, temperature 0), the same model that drafted.
+Sample: every third drafted answer, 8 of 23.
+
+G001 judge supported; machine supported
+  judge said: The answer 'Yes, you were covered yet' is supported by Clause 3.2, which
+  states that the illness waiting period applies for the first 90 days after...
+G004 judge supported; machine supported
+  judge said: The answer correctly states that there is no waiting period for accidents,
+  which is directly supported by Clause 3.1 of the 2024 policy text.
+G007 judge supported; machine unsupported   <-- disagree
+  judge said: The answer correctly states that the maximum amount the 2024 Family Health
+  policy can pay in total in one year is USD 300,000, which is directly...
+G020 judge supported; machine unsupported   <-- disagree
+  judge said: The answer correctly states the exact annual limit figure of USD 500,000
+  as specified in Clause 4.1 of the 2026 Family Health policy.
+G023 judge supported; machine unsupported   <-- disagree
+  judge said: The answer '24 months' is directly supported by the clause text, which
+  states 'We do not pay for treatment of a pre-existing condition during the...
+G030 judge unsupported; machine supported   <-- disagree
+  judge said: The answer claims that the user can claim for asthma treatment in month
+  eight, but Clause 5.2 explicitly states that pre-existing conditions are not...
+G034 judge supported; machine supported
+  judge said: The answer correctly states that dental implants are not covered under the
+  2026 policy with basic dental included, as explicitly stated in Clause 5.4...
+G069 judge supported; machine supported
+  judge said: The answer correctly states that dental treatment is not covered under the
+  policy, which is explicitly stated in Clause 5.4 of the 2023 policy.
+
+Agreement: 4 of 8. The judge flags; the machine check and a human decide.

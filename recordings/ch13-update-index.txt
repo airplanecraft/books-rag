@@ -1,0 +1,63 @@
+Index update drill: the 2026 Family Health wording lands
+Vectors: qwen3-embedding:0.6b, cached from chapter 5; no model runs
+
+Before: idx-2025 live, 108 points, hash 417a20d7ed79
+  versions 2022 22, 2023 22, 2024 28, 2025 34, supporting 2
+  status current 36, superseded 72
+Probe G007 (2024 annual limit) before: top family-health 2024 4.1 p.6 (policy)
+  score 0.579, status superseded
+Probe G020 (2026 annual limit) before: refused (no family-health 2026 wording is
+  held; only supporting documents apply)
+  kept out for G020: faq-family-health-web (faq), claiming every version
+
+Update applied to candidate copy idx-2026 (live index untouched):
+  upserted 24 points (22 clauses of 2026, direct-billing endorsement, brochure)
+  status flipped to superseded: 23 points (2025 wording, dental rider); deleted 0
+  candidate: 132 points, hash 8aea45700d23
+  versions 2022 22, 2023 22, 2024 28, 2025 34, 2026 22, supporting 4
+  status current 37, superseded 95
+  132 = chapter 6's full-rebuild count (128 clauses + 4 supporting)
+
+Probe G007 (2024 annual limit) after: top family-health 2024 4.1 p.6 (policy)
+  score 0.579, status superseded
+Probe G020 (2026 annual limit) after: top family-health 2026 4.1 p.6 (policy)
+  score 0.602, status current
+  kept out for G020: brochure and FAQ, below the wording (Clause 9.2)
+
+Endorsement overlay (chapter 8 kept these out):
+G051 dental, rider on schedule: top family-health 2025
+  endorsement-2024-dental-rider (endorsement) score 0.738, status superseded
+G051 dental, rider not shown: top family-health 2025 5.4 p.9 (policy) score
+  0.703, status superseded
+  kept out: endorsement-2024-dental-rider (rider not shown on schedule)
+G049 network hospital 2026: top family-health 2026
+  endorsement-2026-direct-billing (endorsement) score 0.745, status current
+
+Deletion drill (throwaway candidate): brochure removed, 131 points, discarded
+
+Promotion: pointer idx-2025 -> idx-2026; idx-2025 kept on disk for rollback
+
+Audit log (workspace/qdrant-ch13/audit-log.jsonl):
+  seq 1 index_built hash=417a20d7ed79 index=idx-2025 points=108
+  seq 2 promoted index=idx-2025 pointer_from=none
+  seq 3 update_applied deleted=0 hash=8aea45700d23 index=idx-2026 parent=idx-2025
+      points=132 status_flipped=23 upserted=24
+  seq 4 answer_served citations=family-health 2024 4.1 p.6 (policy); family-health
+      2024 4.3 p.7 (policy); family-health 2024 1.1 p.3 (policy); family-health
+      2024 4.4 p.7 (policy); family-health 2024 8.2 p.12 (policy) index=idx-2026
+      question=G007
+  seq 5 answer_served citations=family-health 2026 4.1 p.6 (policy); family-health
+      2026 4.3 p.7 (policy); family-health 2026 8.2 p.12 (policy); family-health
+      2026 4.4 p.7 (policy); family-health 2026 1.1 p.3 (policy) index=idx-2026
+      question=G020
+  seq 6 answer_served citations=family-health 2025 endorsement-2024-dental-rider
+      (endorsement); family-health 2025 5.4 p.9 (policy); family-health 2025 3.3
+      p.5 (policy); family-health 2025 9.1 p.13 (policy); family-health 2025 3.2
+      p.5 (policy) index=idx-2026 question=G051
+  seq 7 answer_served citations=family-health 2026 endorsement-2026-direct-billing
+      (endorsement); family-health 2026 4.1 p.6 (policy); family-health 2026 7.3
+      p.11 (policy); family-health 2026 4.2 p.6 (policy); family-health 2026 7.1
+      p.10 (policy) index=idx-2026 question=G049
+  seq 8 deletion_drill deleted=brochure-family-health-2026 discarded=True
+      index=idx-drill points=131 reason=withdrawn document drill
+  seq 9 promoted index=idx-2026 pointer_from=idx-2025

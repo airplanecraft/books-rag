@@ -1,0 +1,19 @@
+Evidence pack: family-health 2024 clause 3.2 page 5, clause 4.1 page 6,
+clause 4.3 page 7, and the FAQ page (kept in to test the second lock).
+
+PASS  Good answer: 60 days, cited to clause 3.2
+FAIL  Wrong version cited: 30 days, cited to 2025 clause 3.2
+      caught: citation family-health 2025 clause 3.2 page 5 is not in the evidence pack
+      caught: number 30 does not appear in any cited clause
+FAIL  Stale amount: USD 200,000, cited to clause 4.1
+      caught: number 200000 does not appear in any cited clause
+FAIL  Number from another version: 30 days, cited to clause 3.2
+      caught: number 30 does not appear in any cited clause
+FAIL  Declared version 2025 over 2024 citations
+      caught: declared version '2025' is not the applicable version '2024'
+FAIL  FAQ cited as the authority for the annual limit
+      caught: citation clause faq points at a faq source, not the wording
+      caught: number 200000 does not appear in any cited clause
+PASS  Refusal with no citations
+FAIL  Refusal still carrying a citation
+      caught: a refused answer still carries citations

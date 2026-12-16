@@ -1,0 +1,29 @@
+One verdict per citation, against the gold answer key.
+Supported: expected clause, expected version, corpus page.
+
+G001 answered; expected 2022 clause 3.2; cited 2022 clause 3.2 p5: supported
+G002 answered; expected 2023 clause 3.2; cited 2023 clause 3.2 p5: supported
+G002 answered; expected 2023 clause 3.2; cited 2023 clause 3.3 p5: in pack, wrong clause
+G003 refused; expected 2025 clause 3.2; cited 2025 clause 3.2 p5: supported
+G004 answered; expected 2024 clause 3.1; cited 2024 clause 3.1 p4: supported
+G005 answered; expected 2024 clause 3.3; cited 2024 clause 3.3 p5: supported
+G006 refused; expected 2026 clause 3.3; cited 2026 clause 3.3 p5: supported
+G007 refused; expected 2024 clause 4.1; cited 2024 clause 4.1 p6: supported
+G008 answered; expected 2022 clause 4.2; cited 2022 clause 4.2 p6: supported
+G019 refused; expected 2022 clause 3.2; cited 2022 clause 3.2 p5: supported
+G020 refused; expected 2026 clause 4.1; cited 2026 clause 4.1 p6: supported
+G021 refused; expected 2023 clause 4.3; cited 2023 clause 4.3 p7: supported
+G022 refused; expected 2024 clause 4.4; cited 2024 clause 4.4 p7: supported
+G023 refused; expected 2022 clause 5.2; cited 2022 clause 5.2 p8: supported
+G024 refused; expected 2025 clause 4.2; cited 2025 clause 4.2 p6: supported
+G029 answered; expected 2024 clause 5.1; cited 2024 clause 5.1 p8: supported
+G030 answered; expected 2023 clause 5.2; cited 2023 clause 5.2 p8: supported
+G031 answered; expected 2025 clause 5.3; cited 2025 clause 5.3 p9: supported
+G032 answered; expected 2022 clause 5.4; cited 2022 clause 5.4 p9: supported
+G034 answered; expected 2026 clause 5.4; cited 2026 clause 5.4 p9: supported
+G067 answered; expected 2024 clause 3.2; cited 2024 clause 3.2 p5: supported
+G068 answered; expected 2025 clause 4.1, 2025 clause 9.2; cited 2025 clause 4.1 p6: supported
+G069 answered; expected 2023 clause 5.4; cited 2023 clause 5.4 p9: supported
+G070 answered; expected 2026 clause 4.3; cited 2026 clause 4.3 p7: supported
+
+Verdicts: in pack, wrong clause 1, supported 23.

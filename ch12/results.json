@@ -1,0 +1,2043 @@
+{
+ "meta": {
+  "subset": "24 gold questions: compare 10, multi-hop 8, clarify 6",
+  "chat_model": "qwen3:4b",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "think": false,
+  "temperature": 0,
+  "product": "given as context; versions read from the question"
+ },
+ "records": [
+  {
+   "id": "G037",
+   "category": "cross_version_compare",
+   "question": "We renewed from the 2024 wording to 2025. What changed about the illness waiting period?",
+   "route": "compare",
+   "versions": [
+    "2024",
+    "2025"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "We renewed from the 2024 wording to 2025. What changed about the illness waiting period?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.6460564005219896,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.5739947650070395,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.493611912170734,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.644487573882574,
+     "source": "version 2025 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.5791617919594725,
+     "source": "version 2025 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.493611912170734,
+     "source": "version 2025 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2024",
+     "2025"
+    ],
+    "answer": "The illness waiting period changed from 60 days to 30 days. In 2024, the waiting period was 60 days, while in 2025, it is 30 days.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.2",
+      "page": 5
+     },
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "3.2",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any other changes in the specified conditions waiting period or pre-existing conditions."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 48.73
+  },
+  {
+   "id": "G038",
+   "category": "cross_version_compare",
+   "question": "Compare the annual limit on my old 2023 policy with the 2026 one.",
+   "route": "compare",
+   "versions": [
+    "2023",
+    "2026"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "Compare the annual limit on my old 2023 policy with the 2026 one.",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.6459556394616107,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "4.3",
+     "page": 7,
+     "score": 0.5716351160511044,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "8.2",
+     "page": 12,
+     "score": 0.5574442621852743,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.6322080713257249,
+     "source": "version 2026 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.3",
+     "page": 7,
+     "score": 0.576384296965655,
+     "source": "version 2026 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.2",
+     "page": 12,
+     "score": 0.5370988091609573,
+     "source": "version 2026 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2023",
+     "2026"
+    ],
+    "answer": "The 2023 policy has an annual limit of USD 200,000, while the 2026 policy has an annual limit of USD 500,000. The 2026 policy's limit is higher.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "4.1",
+      "page": 6
+     },
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "4.1",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any other differences between the policies."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 85.09
+  },
+  {
+   "id": "G039",
+   "category": "cross_version_compare",
+   "question": "Did the deductible change between the 2023 and 2024 versions?",
+   "route": "compare",
+   "versions": [
+    "2023",
+    "2024"
+   ],
+   "ending": "refused",
+   "reason": "retrieval still graded weak after 2 rewrite(s)",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "Did the deductible change between the 2023 and 2024 versions?",
+     "failures": [
+      "version 2023 tops out at 0.541, below the 0.55 threshold",
+      "version 2024 tops out at 0.534, below the 0.55 threshold"
+     ],
+     "rewrite": "Did the deductible amount change between the 2023 and 2024 policy versions?",
+     "rewrite_failures": []
+    },
+    {
+     "number": 2,
+     "query": "Did the deductible amount change between the 2023 and 2024 policy versions?",
+     "failures": [
+      "version 2024 tops out at 0.549, below the 0.55 threshold"
+     ],
+     "rewrite": "Did the deductible amount change between the 2023 and 2024 policy versions?",
+     "rewrite_failures": [
+      "the rewrite repeats the previous query"
+     ]
+    },
+    {
+     "number": 3,
+     "query": "Did the deductible amount change between the 2023 and 2024 policy versions?",
+     "failures": [
+      "version 2024 tops out at 0.549, below the 0.55 threshold"
+     ]
+    }
+   ],
+   "retries": 2,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "4.3",
+     "page": 7,
+     "score": 0.5549540746941725,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.4723831812423182,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.43136036975314285,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.3",
+     "page": 7,
+     "score": 0.5493400010021688,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.4723831812423182,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "score": 0.399358462566924,
+     "source": "version 2024 side"
+    }
+   ],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "refuse"
+   ],
+   "seconds": 23.29
+  },
+  {
+   "id": "G040",
+   "category": "cross_version_compare",
+   "question": "How is dental different in 2022 versus 2026?",
+   "route": "compare",
+   "versions": [
+    "2022",
+    "2026"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "How is dental different in 2022 versus 2026?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.4",
+     "page": 9,
+     "score": 0.5660656432228635,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.1",
+     "page": 8,
+     "score": 0.41930928219739333,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.4070888278454933,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.4",
+     "page": 9,
+     "score": 0.6244951076777893,
+     "source": "version 2026 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.1",
+     "page": 8,
+     "score": 0.41930928219739333,
+     "source": "version 2026 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.4070888278454933,
+     "source": "version 2026 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2022",
+     "2026"
+    ],
+    "answer": "In 2022, dental treatment is not covered under this policy, while in 2026, basic dental treatment is included and examinations, cleaning, fillings, and simple extractions are reimbursed at 70 percent of reasonable charges, up to USD 1,500 in each policy year, after a dental waiting period of 90 days. Orthodontics, implants, and cosmetic dental treatment remain excluded in both versions.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "5.4",
+      "page": 9
+     },
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "5.4",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are other differences between the 2022 and 2026 versions."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 104.82
+  },
+  {
+   "id": "G041",
+   "category": "cross_version_compare",
+   "question": "What changed for claim paperwork between 2023 and 2024?",
+   "route": "compare",
+   "versions": [
+    "2023",
+    "2024"
+   ],
+   "ending": "refused",
+   "reason": "retrieval still graded weak after 2 rewrite(s)",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "What changed for claim paperwork between 2023 and 2024?",
+     "failures": [
+      "version 2023 tops out at 0.539, below the 0.55 threshold"
+     ],
+     "rewrite": "What changes were made to the claim submission process for the period from 2023 to 2024?",
+     "rewrite_failures": []
+    },
+    {
+     "number": 2,
+     "query": "What changes were made to the claim submission process for the period from 2023 to 2024?",
+     "failures": [
+      "version 2023 tops out at 0.488, below the 0.55 threshold",
+      "version 2024 tops out at 0.518, below the 0.55 threshold"
+     ],
+     "rewrite": "What changes were made to the claim submission process for the period between 2023 and 2024?",
+     "rewrite_failures": []
+    },
+    {
+     "number": 3,
+     "query": "What changes were made to the claim submission process for the period between 2023 and 2024?",
+     "failures": [
+      "version 2023 tops out at 0.485, below the 0.55 threshold",
+      "version 2024 tops out at 0.517, below the 0.55 threshold"
+     ]
+    }
+   ],
+   "retries": 2,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "7.1",
+     "page": 10,
+     "score": 0.4852391360920525,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.48203439082511124,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "7.2",
+     "page": 11,
+     "score": 0.47425471967955973,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.1",
+     "page": 10,
+     "score": 0.517230068326622,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.48203439082511124,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.2",
+     "page": 11,
+     "score": 0.4809411696759365,
+     "source": "version 2024 side"
+    }
+   ],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "refuse"
+   ],
+   "seconds": 23.67
+  },
+  {
+   "id": "G042",
+   "category": "cross_version_compare",
+   "question": "Compare telemedicine in 2022 and 2024 for me.",
+   "route": "compare",
+   "versions": [
+    "2022",
+    "2024"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "Compare telemedicine in 2022 and 2024 for me.",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "6.1",
+     "page": 10,
+     "score": 0.6235023424044703,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.3798250292993633,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "5.1",
+     "page": 8,
+     "score": 0.37129944098027157,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "6.1",
+     "page": 10,
+     "score": 0.600409236441964,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "score": 0.37129944098027157,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.36460754557670877,
+     "source": "version 2024 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2022",
+     "2024"
+    ],
+    "answer": "In 2022, telemedicine consultations are not covered under this policy. In 2024, telemedicine consultations with a doctor on the Northstar Mutual panel are covered for up to 4 consultations in each policy year.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "6.1",
+      "page": 10
+     },
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "6.1",
+      "page": 10
+     }
+    ],
+    "refused": false,
+    "next_step": "Is there anything else you would like to know about the telemedicine coverage?"
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 88.43
+  },
+  {
+   "id": "G043",
+   "category": "cross_version_compare",
+   "question": "Did the maximum renewal age move between 2023 and 2024?",
+   "route": "compare",
+   "versions": [
+    "2023",
+    "2024"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "Did the maximum renewal age move between 2023 and 2024?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "8.2",
+     "page": 12,
+     "score": 0.7285662273353463,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.5445322105017283,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "2.1",
+     "page": 4,
+     "score": 0.49470240901671675,
+     "source": "version 2023 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.2",
+     "page": 12,
+     "score": 0.7291585128702016,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.5445322105017283,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "2.1",
+     "page": 4,
+     "score": 0.49470240901671675,
+     "source": "version 2024 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2023",
+     "2024"
+    ],
+    "answer": "Yes, the maximum renewal age changed from 65 to 70.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "8.2",
+      "page": 12
+     },
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "8.2",
+      "page": 12
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if other clauses have changed."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 73.0
+  },
+  {
+   "id": "G044",
+   "category": "cross_version_compare",
+   "question": "How did the outpatient co-payment change from 2024 to 2025?",
+   "route": "compare",
+   "versions": [
+    "2024",
+    "2025"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "How did the outpatient co-payment change from 2024 to 2025?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.4",
+     "page": 7,
+     "score": 0.6881934164680767,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.4386261817104028,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "6.1",
+     "page": 10,
+     "score": 0.41671009772827516,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.4",
+     "page": 7,
+     "score": 0.686907362646888,
+     "source": "version 2025 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.4386261817104028,
+     "source": "version 2025 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "6.1",
+     "page": 10,
+     "score": 0.41105404902939763,
+     "source": "version 2025 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2024",
+     "2025"
+    ],
+    "answer": "The outpatient co-payment changed from 20% to 10%.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "4.4",
+      "page": 7
+     },
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "4.4",
+      "page": 7
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are other changes between the versions."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 72.72
+  },
+  {
+   "id": "G045",
+   "category": "cross_version_compare",
+   "question": "Compare the claim deadline in 2022 with 2024.",
+   "route": "compare",
+   "versions": [
+    "2022",
+    "2024"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "Compare the claim deadline in 2022 with 2024.",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "7.2",
+     "page": 11,
+     "score": 0.6569577403118827,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "7.3",
+     "page": 11,
+     "score": 0.5449670431526555,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "9.1",
+     "page": 13,
+     "score": 0.48364869051205667,
+     "source": "version 2022 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.2",
+     "page": 11,
+     "score": 0.6680282214364951,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.3",
+     "page": 11,
+     "score": 0.5449670431526555,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.1",
+     "page": 10,
+     "score": 0.49890348595063805,
+     "source": "version 2024 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2022",
+     "2024"
+    ],
+    "answer": "The claim deadline in 2022 was 90 days after treatment ends, while in 2024 it was 180 days after treatment ends.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "7.2",
+      "page": 11
+     },
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "7.2",
+      "page": 11
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are any other differences between the versions."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 78.86
+  },
+  {
+   "id": "G046",
+   "category": "cross_version_compare",
+   "question": "What happened to the specified-conditions waiting period between 2024 and 2025?",
+   "route": "compare",
+   "versions": [
+    "2024",
+    "2025"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "What happened to the specified-conditions waiting period between 2024 and 2025?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.6540276857213847,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.5526696316073227,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.5370601769670862,
+     "source": "version 2024 side"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.6614269184219014,
+     "source": "version 2025 side"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.553404239471317,
+     "source": "version 2025 side"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.5370601769670862,
+     "source": "version 2025 side"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2024",
+     "2025"
+    ],
+    "answer": "In 2024, the specified-conditions waiting period for cataracts, hernia, haemorrhoids, tonsillitis, and benign tumours is 180 days, while in 2025, it is 120 days.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.3",
+      "page": 5
+     },
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "3.3",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if there are other changes in the waiting periods for other conditions."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 88.78
+  },
+  {
+   "id": "G047",
+   "category": "multi_hop",
+   "question": "I bought the 2024 policy, declared diabetes from before, and need diabetes treatment 18 months later. What rules decide this?",
+   "route": "combine",
+   "versions": [
+    "2024"
+   ],
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "subquestions": [
+    "What is the rule regarding pre-existing conditions in the 2024 policy?",
+    "What is the rule regarding the availability of diabetes treatment in the 2024 policy?",
+    "What is the rule regarding the time limit for needing diabetes treatment in the 2024 policy?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "I bought the 2024 policy, declared diabetes from before, and need diabetes treatment 18 months later. What rules decide this?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.6504290249223765,
+     "source": "What is the rule regarding pre-existing conditions in the 2024 policy?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "1.2",
+     "page": 3,
+     "score": 0.5985715117071041,
+     "source": "What is the rule regarding pre-existing conditions in the 2024 policy?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.42599631999465704,
+     "source": "What is the rule regarding pre-existing conditions in the 2024 policy?"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.4",
+     "page": 9,
+     "score": 0.52572270815985,
+     "source": "What is the rule regarding the availability of diabetes treatment in the 2024 policy?"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "5.1",
+     "page": 8,
+     "score": 0.4737192588608256,
+     "source": "What is the rule regarding the availability of diabetes treatment in the 2024 policy?"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.5624952630545356,
+     "source": "What is the rule regarding the time limit for needing diabetes treatment in the 2024 policy?"
+    },
+    {
+     "label": "E7",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.5296880338148494,
+     "source": "What is the rule regarding the time limit for needing diabetes treatment in the 2024 policy?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "The 2024 policy rules state that a pre-existing condition declared to the insurer and accepted in writing is assessed like any other illness after 12 months of continuous cover. Since the diabetes was declared before the policy start date and 18 months have passed, the treatment would be assessed under the 2024 version.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "5.2",
+      "page": 8
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the diabetes was declared and accepted in writing when the policy was first issued."
+   },
+   "failures": [
+    "number 18 does not appear in any cited clause"
+   ],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 120.89
+  },
+  {
+   "id": "G048",
+   "category": "multi_hop",
+   "question": "My 2025 outpatient bill is large. Walk me through deductible, co-payment and the outpatient cap together.",
+   "route": "combine",
+   "versions": [
+    "2025"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [
+    "What is the deductible for 2025 under my insurance policy?",
+    "What is the co-payment amount for 2025 under my insurance policy?",
+    "What is the outpatient cap for 2025 under my insurance policy?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "My 2025 outpatient bill is large. Walk me through deductible, co-payment and the outpatient cap together.",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.3",
+     "page": 7,
+     "score": 0.6812748322282021,
+     "source": "What is the deductible for 2025 under my insurance policy?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.4",
+     "page": 9,
+     "score": 0.460836025430998,
+     "source": "What is the deductible for 2025 under my insurance policy?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.4",
+     "page": 7,
+     "score": 0.4509034495868407,
+     "source": "What is the deductible for 2025 under my insurance policy?"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.44528784665739163,
+     "source": "What is the co-payment amount for 2025 under my insurance policy?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2025"
+    ],
+    "answer": "In the 2025 policy, the deductible is USD 500 per insured person per policy year (Clause 4.3). After the deductible is met, eligible outpatient expenses are subject to a 10% co-payment (Clause 4.4). The maximum reimbursement for outpatient treatment in a policy year is USD 8,000 (Clause 4.4), which counts toward the annual limit of USD 300,000 (Clause 4.1).",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "4.3",
+      "page": 7
+     },
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "4.4",
+      "page": 7
+     },
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "4.1",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Is there anything else about the 2025 policy you'd like to know?"
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 84.0
+  },
+  {
+   "id": "G049",
+   "category": "multi_hop",
+   "question": "I need inpatient treatment on my 2026 policy at a network hospital. What do I pay and what does Northstar settle directly?",
+   "route": "combine",
+   "versions": [
+    "2026"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [
+    "What is the cost of inpatient treatment under the 2026 policy at a network hospital?",
+    "What does Northstar settle directly for inpatient treatment under the 2026 policy?",
+    "What is the specific amount I need to pay for inpatient treatment under the 2026 policy at a network hospital?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "I need inpatient treatment on my 2026 policy at a network hospital. What do I pay and what does Northstar settle directly?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.2",
+     "page": 6,
+     "score": 0.5744331066314771,
+     "source": "What is the cost of inpatient treatment under the 2026 policy at a network hospital?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "7.3",
+     "page": 11,
+     "score": 0.5128776552272578,
+     "source": "What is the cost of inpatient treatment under the 2026 policy at a network hospital?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.5068266778839295,
+     "source": "What is the cost of inpatient treatment under the 2026 policy at a network hospital?"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "6.1",
+     "page": 10,
+     "score": 0.48960688754472526,
+     "source": "What does Northstar settle directly for inpatient treatment under the 2026 policy?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2026"
+    ],
+    "answer": "For inpatient treatment at a network hospital under your 2026 policy, you pay the deductible, co-payment, and any amount above the USD 400 daily room and board limit. Northstar settles the approved amount directly with the hospital for the room and board charges up to USD 400 per day. Intensive care charges are assessed under the annual limit in Clause 4.1.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "7.3",
+      "page": 11
+     },
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "4.2",
+      "page": 6
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if your treatment is planned and above USD 5,000 to require pre-authorisation."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 116.68
+  },
+  {
+   "id": "G050",
+   "category": "multi_hop",
+   "question": "Four months into my 2024 policy I need a tonsillectomy. Which waiting periods apply to me?",
+   "route": "combine",
+   "versions": [
+    "2024"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [
+    "Which waiting periods apply to me in 2024 for a tonsillectomy?",
+    "What is the waiting period for surgical procedures under my 2024 policy?",
+    "Does my 2024 policy have any specific waiting periods for medical procedures like a tonsillectomy?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "Four months into my 2024 policy I need a tonsillectomy. Which waiting periods apply to me?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.6031183752393074,
+     "source": "Which waiting periods apply to me in 2024 for a tonsillectomy?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.457711828553384,
+     "source": "Which waiting periods apply to me in 2024 for a tonsillectomy?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "7.2",
+     "page": 11,
+     "score": 0.43620339321597895,
+     "source": "Which waiting periods apply to me in 2024 for a tonsillectomy?"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2024",
+     "clause_id": "3.1",
+     "page": 4,
+     "score": 0.47699760222350174,
+     "source": "What is the waiting period for surgical procedures under my 2024 policy?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2024"
+    ],
+    "answer": "In the 2024 policy, the waiting periods that apply to you are the illness waiting period (60 days) and the specified conditions waiting period (180 days). Tonsillitis is a specified condition, so there is an additional 180-day waiting period before treatment is covered. However, if the treatment is for an accidental injury, there is no waiting period.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.2",
+      "page": 5
+     },
+     {
+      "product": "family-health",
+      "version": "2024",
+      "clause_id": "3.3",
+      "page": 5
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if your tonsillectomy is due to an accidental injury or an illness."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 129.26
+  },
+  {
+   "id": "G051",
+   "category": "multi_hop",
+   "question": "I have the 2025 policy plus the dental rider and need a filling after 100 days. What applies?",
+   "route": "combine",
+   "versions": [
+    "2025"
+   ],
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "subquestions": [
+    "What is the coverage for dental procedures under the 2025 policy?",
+    "What is the waiting period for dental coverage under the 2025 policy?",
+    "What is the limit for dental procedures under the 2025 policy?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "I have the 2025 policy plus the dental rider and need a filling after 100 days. What applies?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.4",
+     "page": 9,
+     "score": 0.7058880737863343,
+     "source": "What is the coverage for dental procedures under the 2025 policy?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "5.1",
+     "page": 8,
+     "score": 0.5096487484510028,
+     "source": "What is the coverage for dental procedures under the 2025 policy?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.3",
+     "page": 7,
+     "score": 0.4646730591906944,
+     "source": "What is the coverage for dental procedures under the 2025 policy?"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.5418887160472908,
+     "source": "What is the waiting period for dental coverage under the 2025 policy?"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.5332754699875004,
+     "source": "What is the waiting period for dental coverage under the 2025 policy?"
+    },
+    {
+     "label": "E6",
+     "product": "family-health",
+     "version": "2025",
+     "clause_id": "4.1",
+     "page": 6,
+     "score": 0.5743900585117925,
+     "source": "What is the limit for dental procedures under the 2025 policy?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2025"
+    ],
+    "answer": "With the dental rider, you can get a 50% reimbursement of reasonable charges for a filling after 100 days, up to USD 1,000 per policy year, after a 90-day waiting period. The dental waiting period is 90 days, so 100 days after the policy start date would be within the waiting period. However, the 100-day mark is after the 90-day waiting period, so the filling would be covered.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2025",
+      "clause_id": "5.4",
+      "page": 9
+     }
+    ],
+    "refused": false,
+    "next_step": "Check the exact policy start date to confirm the 100-day mark is after the 90-day waiting period."
+   },
+   "failures": [
+    "number 100 does not appear in any cited clause"
+   ],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 125.27
+  },
+  {
+   "id": "G052",
+   "category": "multi_hop",
+   "question": "My 2023 claim documents are ready but treatment ended 100 days ago. Can I still claim, and what must I send?",
+   "route": "combine",
+   "versions": [
+    "2023"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [
+    "What is the time limit for submitting a claim for treatment that ended 100 days ago under the 2023 policy?",
+    "What documents are required to support a claim for treatment that ended 100 days ago under the 2023 policy?",
+    "Is it possible to claim for treatment that ended 100 days ago under the 2023 policy?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "My 2023 claim documents are ready but treatment ended 100 days ago. Can I still claim, and what must I send?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "7.2",
+     "page": 11,
+     "score": 0.7348841976668411,
+     "source": "What is the time limit for submitting a claim for treatment that ended 100 days ago under the 2023 policy?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.3",
+     "page": 5,
+     "score": 0.6790480310543778,
+     "source": "What is the time limit for submitting a claim for treatment that ended 100 days ago under the 2023 policy?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2023",
+     "clause_id": "3.2",
+     "page": 5,
+     "score": 0.6552379789196697,
+     "source": "What is the time limit for submitting a claim for treatment that ended 100 days ago under the 2023 policy?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2023"
+    ],
+    "answer": "You can still claim as the 120 day deadline has passed. You must send the documents in Clause 7.1.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2023",
+      "clause_id": "7.2",
+      "page": 11
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if your claim is eligible under Section 4."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 84.51
+  },
+  {
+   "id": "G053",
+   "category": "multi_hop",
+   "question": "I am 66, bought in 2022, and kept renewing. Why might renewal stop even though I always paid?",
+   "route": "combine",
+   "versions": [
+    "2022"
+   ],
+   "ending": "refused",
+   "reason": "the draft failed the citation check",
+   "subquestions": [
+    "What is the age limit for renewal under the policy clause?",
+    "What is the policy term and renewal period as specified in the policy clause?",
+    "What are the specific conditions that might lead to renewal stopping despite continued payment as per the policy clause?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "I am 66, bought in 2022, and kept renewing. Why might renewal stop even though I always paid?",
+     "failures": []
+    }
+   ],
+   "retries": 0,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.2",
+     "page": 12,
+     "score": 0.7992574583115964,
+     "source": "What is the age limit for renewal under the policy clause?"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "2.1",
+     "page": 4,
+     "score": 0.6795749337725162,
+     "source": "What is the age limit for renewal under the policy clause?"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.6050262361052986,
+     "source": "What is the age limit for renewal under the policy clause?"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2022",
+     "clause_id": "9.1",
+     "page": 13,
+     "score": 0.6096407689861081,
+     "source": "What is the policy term and renewal period as specified in the policy clause?"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2022"
+    ],
+    "answer": "The policy may stop renewing because the insured person is 66 years old, which is beyond the 65-year age limit specified in clause 8.2. The policy can only be renewed up to the renewal date immediately before the insured person's 65th birthday. Since the insured person is 66, renewal is no longer allowed.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2022",
+      "clause_id": "8.2",
+      "page": 12
+     }
+    ],
+    "refused": false,
+    "next_step": "Check the policy schedule for the start date and renewal dates."
+   },
+   "failures": [
+    "number 66 does not appear in any cited clause"
+   ],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer",
+    "refuse"
+   ],
+   "seconds": 85.36
+  },
+  {
+   "id": "G054",
+   "category": "multi_hop",
+   "question": "The brochure says one number and my 2026 wording says another. Which document wins?",
+   "route": "combine",
+   "versions": [
+    "2026"
+   ],
+   "ending": "answered",
+   "reason": "",
+   "subquestions": [
+    "What is the number stated in the brochure?",
+    "What is the number stated in the 2026 wording?",
+    "Which document (brochure or 2026 wording) takes precedence in determining the correct number?"
+   ],
+   "dropped": [],
+   "attempts": [
+    {
+     "number": 1,
+     "query": "The brochure says one number and my 2026 wording says another. Which document wins?",
+     "failures": [
+      "the closest clause scored 0.430, below the 0.55 threshold for evidence"
+     ],
+     "rewrite": "Which document takes precedence regarding the number stated in the brochure versus the 2026 policy wording?",
+     "rewrite_failures": []
+    },
+    {
+     "number": 2,
+     "query": "Which document takes precedence regarding the number stated in the brochure versus the 2026 policy wording?",
+     "failures": []
+    }
+   ],
+   "retries": 1,
+   "pack": [
+    {
+     "label": "E1",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "9.2",
+     "page": 13,
+     "score": 0.6267943294350121,
+     "source": "rewritten query"
+    },
+    {
+     "label": "E2",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.1",
+     "page": 12,
+     "score": 0.516553224798394,
+     "source": "rewritten query"
+    },
+    {
+     "label": "E3",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "2.1",
+     "page": 4,
+     "score": 0.4444741284151631,
+     "source": "rewritten query"
+    },
+    {
+     "label": "E4",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "5.2",
+     "page": 8,
+     "score": 0.42340929532482036,
+     "source": "rewritten query"
+    },
+    {
+     "label": "E5",
+     "product": "family-health",
+     "version": "2026",
+     "clause_id": "8.2",
+     "page": 12,
+     "score": 0.3990637983111435,
+     "source": "rewritten query"
+    }
+   ],
+   "answer": {
+    "versions": [
+     "2026"
+    ],
+    "answer": "The 2026 wording wins. According to clause 9.2, if an endorsement conflicts with the main policy wording, the endorsement prevails for the people, period and subject matter it states. However, a brochure, summary or frequently asked questions page does not change this policy; if such a document conflicts with the policy wording, the policy wording prevails.",
+    "citations": [
+     {
+      "product": "family-health",
+      "version": "2026",
+      "clause_id": "9.2",
+      "page": 13
+     }
+    ],
+    "refused": false,
+    "next_step": "Check if the brochure conflicts with the policy wording."
+   },
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "retrieve",
+    "grade_retrieval",
+    "rewrite_query",
+    "retrieve",
+    "grade_retrieval",
+    "generate",
+    "verify_answer"
+   ],
+   "seconds": 114.31
+  },
+  {
+   "id": "G061",
+   "category": "version_unknown_clarify",
+   "question": "How long is the waiting period on my policy?",
+   "route": "clarify",
+   "versions": [],
+   "ending": "clarified",
+   "reason": "Which policy version applies to you? Name the year your policy was sold under, or the date you bought or renewed it. The answer differs by version, so answering now would mean guessing which contract you hold.",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [],
+   "retries": 0,
+   "pack": [],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "clarify"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G062",
+   "category": "version_unknown_clarify",
+   "question": "What is my annual limit?",
+   "route": "clarify",
+   "versions": [],
+   "ending": "clarified",
+   "reason": "Which policy version applies to you? Name the year your policy was sold under, or the date you bought or renewed it. The answer differs by version, so answering now would mean guessing which contract you hold.",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [],
+   "retries": 0,
+   "pack": [],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "clarify"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G063",
+   "category": "version_unknown_clarify",
+   "question": "Is dental covered for me?",
+   "route": "clarify",
+   "versions": [],
+   "ending": "clarified",
+   "reason": "Which policy version applies to you? Name the year your policy was sold under, or the date you bought or renewed it. The answer differs by version, so answering now would mean guessing which contract you hold.",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [],
+   "retries": 0,
+   "pack": [],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "clarify"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G064",
+   "category": "version_unknown_clarify",
+   "question": "How much deductible do I have to pay?",
+   "route": "clarify",
+   "versions": [],
+   "ending": "clarified",
+   "reason": "Which policy version applies to you? Name the year your policy was sold under, or the date you bought or renewed it. The answer differs by version, so answering now would mean guessing which contract you hold.",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [],
+   "retries": 0,
+   "pack": [],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "clarify"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G065",
+   "category": "version_unknown_clarify",
+   "question": "Can I email scans of my invoices for a claim?",
+   "route": "clarify",
+   "versions": [],
+   "ending": "clarified",
+   "reason": "Which policy version applies to you? Name the year your policy was sold under, or the date you bought or renewed it. The answer differs by version, so answering now would mean guessing which contract you hold.",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [],
+   "retries": 0,
+   "pack": [],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "clarify"
+   ],
+   "seconds": 0.0
+  },
+  {
+   "id": "G066",
+   "category": "version_unknown_clarify",
+   "question": "Until what age can I renew?",
+   "route": "clarify",
+   "versions": [],
+   "ending": "clarified",
+   "reason": "Which policy version applies to you? Name the year your policy was sold under, or the date you bought or renewed it. The answer differs by version, so answering now would mean guessing which contract you hold.",
+   "subquestions": [],
+   "dropped": [],
+   "attempts": [],
+   "retries": 0,
+   "pack": [],
+   "answer": null,
+   "failures": [],
+   "visited": [
+    "parse_route",
+    "clarify"
+   ],
+   "seconds": 0.0
+  }
+ ]
+}
